@@ -1,0 +1,17 @@
+{
+  "stats": {
+    "projects": 120,
+    "variants": 5760,
+    "events": 131479,
+    "accompaniment": 353747,
+    "borrowed": 188,
+    "inversions": 523,
+    "modulations": 72,
+    "actions": 90,
+    "lab": 78,
+    "review": 0,
+    "proposals": 600,
+    "rejected": 42
+  },
+  "failures": {}
+}

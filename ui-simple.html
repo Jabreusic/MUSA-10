@@ -1,0 +1,178 @@
+<style>
+/* ===== MUSA 10 · INTERFAZ SIMPLIFICADA POR OBJETIVO ===== */
+.wf-hub{max-width:1760px;margin:10px auto 0;padding:0 15px}
+.wf-hub-inner{background:linear-gradient(135deg,#1d212b,#171a22);border:1px solid var(--line);border-radius:15px;padding:12px 14px;display:flex;flex-direction:column;gap:10px}
+.wf-hub-top{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.wf-hub-title{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.wf-hub-title h2{font-size:15px;font-weight:750;letter-spacing:.2px}
+.wf-hub-title span{font-size:12px;color:var(--muted)}
+.wf-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+.wf-tab{display:flex;flex-direction:column;align-items:flex-start;gap:3px;text-align:left;padding:10px 12px;border-radius:11px;border:1px solid #353b49;background:#20242f;color:var(--text);transition:border-color .15s,background .15s,transform .08s}
+.wf-tab:hover{border-color:#697489;background:#262b38}
+.wf-tab.active{border-color:var(--accent);background:linear-gradient(145deg,#352b22,#242228);box-shadow:0 0 0 1px #dbb18455}
+.wf-tab-head{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:750;color:var(--text)}
+.wf-tab.active .wf-tab-head{color:#ffe6c7}
+.wf-tab-sub{font-size:11px;font-weight:450;color:var(--muted);line-height:1.3}
+
+/* Guided Action Card inside Sidebar */
+.wf-guide{background:linear-gradient(160deg,#232834,#1c202a);border:1px solid #474139;border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px}
+.wf-guide-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.wf-guide-head h3{font-size:14px;color:#ffe6c7}
+.wf-badge{font-size:11px;padding:3px 8px;border-radius:999px;background:#293630;border:1px solid #415e4f;color:#bfe6cf;font-weight:650}
+.wf-badge.empty{background:#342a22;border-color:#5a4636;color:#ebd0b0}
+.wf-guide p{font-size:12px;color:#c2c7d4;line-height:1.45}
+.wf-step-label{font-size:10px;text-transform:uppercase;letter-spacing:1.1px;color:var(--accent);font-weight:800;margin-bottom:4px}
+.wf-quick-row{display:flex;flex-wrap:wrap;gap:6px}
+.wf-quick-row button{flex:1;min-width:92px;font-size:12px;padding:8px 9px}
+.wf-action-grid{display:grid;grid-template-columns:1fr 1fr;gap:7px}
+.wf-action-grid button{font-size:12px;padding:9px 10px;text-align:left;justify-content:flex-start;line-height:1.25}
+.wf-action-grid button.wf-span2{grid-column:1 / -1;justify-content:center}
+.wf-pill-row{display:flex;flex-wrap:wrap;gap:6px}
+.wf-pill-row button{font-size:11px;padding:6px 9px;border-radius:999px;background:#232836}
+.wf-inline-row{display:flex;gap:6px;align-items:center}
+.wf-inline-row select{flex:1;font-size:12px;padding:7px 8px}
+.wf-inline-row button{flex:none;font-size:12px;padding:7px 11px}
+.wf-cat-row{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:6px}
+.wf-cat-pill{font-size:10.5px;padding:4px 8px;border-radius:999px;background:#1b1f29;border:1px solid #353c4c;color:var(--muted);font-weight:650}
+.wf-cat-pill.active{border-color:var(--accent);color:#ffe6c7;background:#342a21}
+.wf-recipe-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px;max-height:230px;overflow:auto;padding-right:2px}
+/* 16-step Kick-to-Bass Sequencer (FL Channel Rack style) */
+.kick-seq-box{background:#161a22;border:1px solid #353e4e;border-radius:9px;padding:8px;display:flex;flex-direction:column;gap:6px}
+.kick-seq-head{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap;font-size:11px;color:#d6dce8;font-weight:700}
+.kick-seq-presets{display:flex;gap:4px;flex-wrap:wrap}
+.kick-seq-presets button{font-size:10px;padding:3px 6px;border-radius:6px;background:#232936}
+.kick-seq-grid{display:grid;grid-template-columns:repeat(16,minmax(0,1fr));gap:3px}
+.kick-seq-row-lbl{font-size:10px;color:var(--muted);margin:2px 0 -2px;display:flex;justify-content:space-between;align-items:center}
+.kick-step{height:24px;padding:0;border-radius:4px;border:1px solid #3f485b;background:#262c38;font-size:9px;color:#8e97aa;font-weight:700}
+.kick-step.grp-b{background:#3c252b;border-color:#663c46;color:#c79da6}
+.kick-step.on{background:var(--accent)!important;border-color:#ffe4be!important;color:#1f160d!important;box-shadow:0 0 8px #dbb18466}
+.kick-seq-foot{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.kick-seq-foot select{flex:1;min-width:130px;font-size:11px;padding:4px 6px}
+.kick-seq-foot button{font-size:11px;padding:5px 9px}
+.wf-recipe-btn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;padding:8px 9px;border-radius:9px;background:#202531;border:1px solid #353c4c;text-align:left;transition:border-color .15s,background .15s}
+.wf-recipe-btn:hover{border-color:#748096;background:#272d3c}
+.wf-recipe-btn.active{border-color:var(--accent);background:#342a21;box-shadow:0 0 0 1px #dbb18455}
+.wf-recipe-btn strong{font-size:11.5px;color:var(--text);line-height:1.2}
+.wf-recipe-btn.active strong{color:#ffe6c7}
+.wf-recipe-btn span{font-size:10px;color:var(--muted);font-weight:450;line-height:1.2}
+.wf-feedback{font-size:12px;line-height:1.45;color:#cfe4d8;background:#1a2520;border:1px solid #355043;border-radius:8px;padding:8px 10px;display:none}
+.wf-feedback.show{display:block}
+.wf-feedback.warn{color:#f5d5b5;background:#2f251c;border-color:#5d4633}
+
+/* MIDI Dropzone & Full-Window Overlay */
+.wf-dropzone{border:1.5px dashed #5a6375;border-radius:10px;padding:9px 10px;text-align:center;font-size:11.5px;color:#b8c0d0;background:#181c24;cursor:pointer;transition:border-color .15s,background .15s,color .15s}
+.wf-dropzone:hover,.wf-dropzone.over{border-color:var(--accent);background:#2a241d;color:#ffe6c7}
+.midi-drop-overlay{position:fixed;inset:0;background:#0e1118e0;backdrop-filter:blur(6px);z-index:200;display:none;align-items:center;justify-content:center;padding:20px;pointer-events:none}
+.midi-drop-overlay.open{display:flex}
+.midi-drop-box{border:2px dashed var(--accent);border-radius:18px;padding:34px 42px;background:#1b1f29;text-align:center;max-width:460px;box-shadow:0 20px 60px #000a}
+.midi-drop-box h3{font-size:18px;color:#ffe6c7;margin-bottom:8px}
+.midi-drop-box p{font-size:13px;color:#c5cbd8;line-height:1.5}
+
+/* More Options Sidebar Toggle & Compact Stage Bar */
+.wf-more-side-btn{display:none;width:100%;font-size:12px;padding:8px 10px;margin-top:2px;color:var(--muted);border-style:dashed}
+body.simple-ui .wf-more-side-btn{display:inline-flex}
+.stage-extras-bar{display:none;align-items:center;justify-content:space-between;gap:8px;padding:7px 12px;border-bottom:1px solid var(--line);background:#181c24;flex-wrap:wrap}
+.stage-extras-bar button{font-size:11px;padding:5px 9px}
+body.simple-ui .stage-extras-bar{display:flex}
+
+/* ===== ULTRA-CLEAN SIMPLE MODE VISIBILITY RULES ===== */
+body.simple-ui .wf-adv{display:none!important}
+body.simple-ui .assistant .settings .field-grid{grid-template-columns:repeat(auto-fit,minmax(120px,1fr))}
+body.simple-ui #genreHint{display:none!important}
+
+/* Clean Top Bar & Headers in Simple Mode */
+body.simple-ui .bar-fx{display:none}
+body.simple-ui #exportMelChords{display:none}
+body.simple-ui #jumpAcc{display:none}
+body.simple-ui .assistant .panel-head{display:none}
+body.simple-ui .stage .panel-head .eyebrow{display:none}
+body.simple-ui .wf-name-box{display:none}
+
+/* Tuck Secondary Sidebar Panels behind "Más opciones" in Simple Mode */
+body.simple-ui:not(.show-more-side) #sfPanel,
+body.simple-ui:not(.show-more-side) #proPanel,
+body.simple-ui:not(.show-more-side) .wf-saved-block{display:none}
+
+body.simple-ui #proPanel{padding:8px 10px;margin:4px 0;background:#171a21}
+body.simple-ui #proPanel .wf-adv-pro{display:none!important}
+body.simple-ui #proPanel label[for="freedom"],
+body.simple-ui #proPanel #freedom{display:none}
+body.simple-ui #proPanel label.wf-engine-lbl{font-size:11px;margin-bottom:3px}
+body.simple-ui #proPanel #engine{font-size:12px;padding:6px 8px;margin-bottom:4px}
+body.simple-ui #sfPanel{margin:4px 0;padding:8px 10px}
+body.simple-ui #sfPanel summary,
+body.simple-ui #proPanel summary{font-size:12px}
+
+/* Hide redundant / heavy stage toolbars & bottom keyboard unless toggled */
+body.simple-ui .wf-stage-mel-ops{display:none}
+body.simple-ui:not(.show-rhythm) .rhythm-panel{display:none}
+body.simple-ui:not(.show-audit) #musicAudit{display:none}
+body.simple-ui:not(.show-note-tools) .inspector-grid{display:none}
+body.simple-ui:not(.show-kbd) .wf-kbd-block{display:none}
+body.simple-ui .roll-view{height:470px}
+
+/* Mode-specific focus */
+body.simple-ui[data-wf="harmonize"] .wf-only-new,
+body.simple-ui[data-wf="continue"] .wf-only-new,
+body.simple-ui[data-wf="accompany"] .wf-only-new{display:none!important}
+
+body.simple-ui[data-wf="harmonize"] .wf-hide-mel-modes,
+body.simple-ui[data-wf="continue"] .wf-hide-mel-modes{display:none!important}
+
+body.simple-ui[data-wf="accompany"] #accompaniment{order:-1;border-color:#5b4d3e}
+body.simple-ui[data-wf="accompany"]:not(.show-acc-bank) .wf-bank-block{display:none}
+body.simple-ui[data-wf="new"] .wf-mic-block,
+body.simple-ui[data-wf="accompany"] .wf-mic-block{display:none}
+
+body:not(.simple-ui) #wfGuide{display:none}
+
+@media(max-width:1100px){
+ .wf-tabs{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media(max-width:720px){
+ .wf-hub{padding:0 9px;margin-top:9px}
+ .wf-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .wf-action-grid{grid-template-columns:1fr}
+}
+</style>
+
+<div class="midi-drop-overlay" id="midiDropOverlay" aria-hidden="true">
+ <div class="midi-drop-box">
+  <h3>🎵 Suelta tu archivo MIDI aquí</h3>
+  <p>MUSA cargará las notas automáticamente en el lienzo para que puedas armonizarlas, continuarlas o crear acompañamiento.</p>
+ </div>
+</div>
+
+<section class="wf-hub" id="wfHub" aria-label="¿Qué quieres hacer hoy?">
+ <div class="wf-hub-inner">
+  <div class="wf-hub-top">
+   <div class="wf-hub-title">
+    <h2>¿Qué quieres hacer ahora?</h2>
+    <span>Elige tu objetivo o arrastra un archivo <code>.mid</code> desde FL Studio / tu PC.</span>
+   </div>
+   <button id="wfStudioToggle" class="ghost" style="font-size:12px;padding:6px 11px">⚙ Modo estudio completo</button>
+  </div>
+  <div class="wf-tabs" role="tablist">
+   <button class="wf-tab active" data-wf="new" role="tab" aria-selected="true">
+    <span class="wf-tab-head">✦ Idea nueva</span>
+    <span class="wf-tab-sub">Crea melodía y acordes desde cero</span>
+   </button>
+   <button class="wf-tab" data-wf="harmonize" role="tab" aria-selected="false">
+    <span class="wf-tab-head">🎹 Armonizar mi melodía</span>
+    <span class="wf-tab-sub">Encuentra acordes o 2ª voz para tus notas</span>
+   </button>
+   <button class="wf-tab" data-wf="continue" role="tab" aria-selected="false">
+    <span class="wf-tab-head">↗ Seguir mi melodía</span>
+    <span class="wf-tab-sub">Continúa, responde o varía tu frase</span>
+   </button>
+   <button class="wf-tab" data-wf="accompany" role="tab" aria-selected="false">
+    <span class="wf-tab-head">🎸 Crear acompañamiento</span>
+    <span class="wf-tab-sub">Bajo 808, piano, pads, guitarra o batería</span>
+   </button>
+   <button class="wf-tab" data-wf="studio" role="tab" aria-selected="false">
+    <span class="wf-tab-head">🎛 Estudio completo</span>
+    <span class="wf-tab-sub">Todas las opciones avanzadas de MUSA</span>
+   </button>
+  </div>
+ </div>
+</section>

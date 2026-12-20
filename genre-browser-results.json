@@ -1,0 +1,45 @@
+{
+  "profiles": 23,
+  "config": [
+    {
+      "id": "dembow",
+      "weight": 0.6
+    },
+    {
+      "id": "dancehall",
+      "weight": 0.3
+    },
+    {
+      "id": "modern",
+      "weight": 0.1
+    }
+  ],
+  "roles": {
+    "lead": "trap",
+    "bass": "dancehall",
+    "chords": "trapsoul",
+    "counter": "drill"
+  },
+  "learned": 2,
+  "rejected": 1,
+  "errors": [],
+  "samples": [
+    {
+      "id": "dembow",
+      "start": 0
+    },
+    {
+      "id": "reggaeton",
+      "start": 4.909090909090909
+    },
+    {
+      "id": "trap",
+      "start": 9.818181818181818
+    },
+    {
+      "id": "drill",
+      "start": 14.727272727272727
+    }
+  ],
+  "bytes": 916410
+}

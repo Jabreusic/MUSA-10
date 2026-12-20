@@ -1,0 +1,398 @@
+[
+  {
+    "voice": "piano",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.026627447823469985,
+    "early": 0
+  },
+  {
+    "voice": "piano",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.026688855701206056,
+    "early": 0
+  },
+  {
+    "voice": "piano",
+    "n": 69,
+    "hz": 440,
+    "measured": 440,
+    "cents": 0,
+    "signal": 0.027072132348619753,
+    "early": 0
+  },
+  {
+    "voice": "piano",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 466.1637615180899,
+    "cents": 0,
+    "signal": 0.027144672250715936,
+    "early": 0
+  },
+  {
+    "voice": "piano",
+    "n": 81,
+    "hz": 880,
+    "measured": 880,
+    "cents": 0,
+    "signal": 0.028804817579572182,
+    "early": 0
+  },
+  {
+    "voice": "keys",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.03866105480011058,
+    "early": 0
+  },
+  {
+    "voice": "keys",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.038661054722212596,
+    "early": 0
+  },
+  {
+    "voice": "keys",
+    "n": 69,
+    "hz": 440,
+    "measured": 440,
+    "cents": 0,
+    "signal": 0.03866105482899241,
+    "early": 0
+  },
+  {
+    "voice": "keys",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 466.1637615180899,
+    "cents": 0,
+    "signal": 0.038661054776578205,
+    "early": 0
+  },
+  {
+    "voice": "keys",
+    "n": 81,
+    "hz": 880,
+    "measured": 880,
+    "cents": 0,
+    "signal": 0.03866105494822744,
+    "early": 0
+  },
+  {
+    "voice": "bell",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.0264183100419176,
+    "early": 0
+  },
+  {
+    "voice": "bell",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.026418838461036133,
+    "early": 0
+  },
+  {
+    "voice": "bell",
+    "n": 69,
+    "hz": 440,
+    "measured": 440,
+    "cents": 0,
+    "signal": 0.026420044925610755,
+    "early": 0
+  },
+  {
+    "voice": "bell",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 466.1637615180899,
+    "cents": 0,
+    "signal": 0.026420150513949033,
+    "early": 0
+  },
+  {
+    "voice": "bell",
+    "n": 81,
+    "hz": 880,
+    "measured": 880,
+    "cents": 0,
+    "signal": 0.026421033174065564,
+    "early": 0
+  },
+  {
+    "voice": "pluck",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.01559954693494647,
+    "early": -1
+  },
+  {
+    "voice": "pluck",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.016379583318952427,
+    "early": -1
+  },
+  {
+    "voice": "pluck",
+    "n": 69,
+    "hz": 440,
+    "measured": 440,
+    "cents": 0,
+    "signal": 0.01950947401883723,
+    "early": -2
+  },
+  {
+    "voice": "pluck",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 466.1637615180899,
+    "cents": 0,
+    "signal": 0.019348258355282946,
+    "early": -2
+  },
+  {
+    "voice": "pluck",
+    "n": 81,
+    "hz": 880,
+    "measured": 880,
+    "cents": 0,
+    "signal": 0.006195807888377923,
+    "early": -3
+  },
+  {
+    "voice": "lead",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.030064888816570913,
+    "early": 0
+  },
+  {
+    "voice": "lead",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.031925622489793255,
+    "early": 0
+  },
+  {
+    "voice": "lead",
+    "n": 69,
+    "hz": 440,
+    "measured": 441.782679340603,
+    "cents": 7,
+    "signal": 0.02169805191828571,
+    "early": 15
+  },
+  {
+    "voice": "lead",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 464.28269975207314,
+    "cents": -7,
+    "signal": 0.021588104678990857,
+    "early": 13
+  },
+  {
+    "voice": "lead",
+    "n": 81,
+    "hz": 880,
+    "measured": 883.565358681206,
+    "cents": 7,
+    "signal": 0.025091984078091083,
+    "early": 0
+  },
+  {
+    "voice": "flute",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.035100159373877456,
+    "early": -5
+  },
+  {
+    "voice": "flute",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.034869094190264543,
+    "early": -5
+  },
+  {
+    "voice": "flute",
+    "n": 69,
+    "hz": 440,
+    "measured": 440,
+    "cents": 0,
+    "signal": 0.03342388376250374,
+    "early": -5
+  },
+  {
+    "voice": "flute",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 466.1637615180899,
+    "cents": 0,
+    "signal": 0.033149556302687,
+    "early": -5
+  },
+  {
+    "voice": "flute",
+    "n": 81,
+    "hz": 880,
+    "measured": 880,
+    "cents": 0,
+    "signal": 0.026651397218108254,
+    "early": -5
+  },
+  {
+    "voice": "808",
+    "n": 33,
+    "hz": 55,
+    "measured": 55,
+    "cents": 0,
+    "signal": 0.07346420013574,
+    "early": -2
+  },
+  {
+    "voice": "808",
+    "n": 34,
+    "hz": 58.27047018976124,
+    "measured": 58.27047018976124,
+    "cents": 0,
+    "signal": 0.0735723551388769,
+    "early": -2
+  },
+  {
+    "voice": "808",
+    "n": 38,
+    "hz": 73.41619197935188,
+    "measured": 73.41619197935188,
+    "cents": 0,
+    "signal": 0.07407232006273579,
+    "early": -2
+  },
+  {
+    "voice": "808",
+    "n": 45,
+    "hz": 110,
+    "measured": 110,
+    "cents": 0,
+    "signal": 0.07585722854440732,
+    "early": -2
+  },
+  {
+    "voice": "padLayer",
+    "n": 57,
+    "hz": 220,
+    "measured": 220.508895605278,
+    "cents": 4,
+    "signal": 0.011945816987290562,
+    "early": 13
+  },
+  {
+    "voice": "padLayer",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 262.98919438537564,
+    "cents": 9,
+    "signal": 0.009870214452880959,
+    "early": 21
+  },
+  {
+    "voice": "padLayer",
+    "n": 69,
+    "hz": 440,
+    "measured": 442.2933416182494,
+    "cents": 9,
+    "signal": 0.01014011523806779,
+    "early": 9
+  },
+  {
+    "voice": "padLayer",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 468.5934723253834,
+    "cents": 9,
+    "signal": 0.01029774998098349,
+    "early": 8
+  },
+  {
+    "voice": "padLayer",
+    "n": 81,
+    "hz": 880,
+    "measured": 884.5866832364989,
+    "cents": 9,
+    "signal": 0.011318803471350369,
+    "early": 11
+  },
+  {
+    "voice": "counterLayer",
+    "n": 57,
+    "hz": 220,
+    "measured": 220,
+    "cents": 0,
+    "signal": 0.01575700232079712,
+    "early": 0
+  },
+  {
+    "voice": "counterLayer",
+    "n": 60,
+    "hz": 261.6255653005986,
+    "measured": 261.6255653005986,
+    "cents": 0,
+    "signal": 0.015787844816970507,
+    "early": 0
+  },
+  {
+    "voice": "counterLayer",
+    "n": 69,
+    "hz": 440,
+    "measured": 440,
+    "cents": 0,
+    "signal": 0.015980896975341902,
+    "early": 0
+  },
+  {
+    "voice": "counterLayer",
+    "n": 70,
+    "hz": 466.1637615180899,
+    "measured": 466.1637615180899,
+    "cents": 0,
+    "signal": 0.016017553823216554,
+    "early": 0
+  },
+  {
+    "voice": "counterLayer",
+    "n": 81,
+    "hz": 880,
+    "measured": 880,
+    "cents": 0,
+    "signal": 0.01687974374348651,
+    "early": 0
+  }
+]

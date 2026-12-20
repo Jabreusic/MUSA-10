@@ -1,0 +1,13 @@
+<details id="sfPanel" style="border:1px solid var(--line);border-radius:12px;padding:10px;margin:10px 0">
+<summary style="color:var(--accent);cursor:pointer;font-weight:700">Instrumentos · SoundFont SF2</summary>
+<div class="hint" id="sfStatus" role="status">Elige la carpeta Biblioteca MUSA o un archivo .sf2. El audio se procesa en este navegador.</div>
+<div class="buttons"><button id="sfOpen">Cargar carpeta</button><button id="sfOne">Abrir SF2</button></div>
+<input type="file" hidden id="sfFolder" webkitdirectory multiple><input type="file" hidden id="sfFiles" accept=".sf2" multiple>
+<label for="sfTarget">Destino</label><select id="sfTarget"></select>
+<label for="sfSearch">Buscar banco o sonido</label><input type="search" id="sfSearch" placeholder="Piano, violín, brass…" style="width:100%">
+<label for="sfCategory">Familia</label><select id="sfCategory"></select>
+<label for="sfBank">Banco SF2</label><select id="sfBank"></select>
+<label for="sfPatch">Sonido</label><select id="sfPatch"></select>
+<div class="buttons"><button id="sfListen">▶ Probar</button><button class="primary" id="sfAssign">Asignar</button><button id="sfClear">Quitar</button></div>
+<div id="sfActive" class="hint"></div>
+</details>

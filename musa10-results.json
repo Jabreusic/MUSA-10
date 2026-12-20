@@ -1,0 +1,70 @@
+{
+  "results": [
+    {
+      "original": true,
+      "genres": [
+        "trap",
+        "drill",
+        "dembow",
+        "reggaeton",
+        "rap",
+        "boombap",
+        "trapsoul",
+        "afro"
+      ],
+      "notes": 43,
+      "saved": 1,
+      "controls": 157
+    },
+    {
+      "original": false,
+      "genres": [
+        "trap",
+        "drill",
+        "dembow",
+        "reggaeton",
+        "rap",
+        "boombap",
+        "trapsoul",
+        "afro"
+      ],
+      "notes": 43,
+      "saved": 1,
+      "controls": 346,
+      "advanced": {
+        "report": [
+          [
+            "4/4",
+            63
+          ],
+          [
+            "3/4",
+            54
+          ],
+          [
+            "6/8",
+            55
+          ],
+          [
+            "5/4",
+            65
+          ],
+          [
+            "7/8",
+            61
+          ]
+        ],
+        "actions": 15,
+        "layers": 17
+      },
+      "all": 732,
+      "lead": 260,
+      "poly": 319,
+      "chord": 188,
+      "json": 1804,
+      "txt": 21,
+      "wav": 449106
+    }
+  ],
+  "errors": []
+}

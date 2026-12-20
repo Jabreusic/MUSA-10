@@ -1,0 +1,85 @@
+<style>
+#proPanel{margin:10px 0;border:1px solid var(--line,#41434c);border-radius:12px;padding:10px}
+#proPanel summary{font-weight:650;cursor:pointer;padding:5px;color:var(--accent)}
+#proPanel .field-grid,#proPanel .buttons{margin:8px 0;grid-template-columns:1fr 1fr}
+#proPanel .ctl{display:grid;grid-template-columns:1.3fr 1fr 24px;gap:5px;align-items:center;font-size:11px}
+#proPanel input[type=range]{width:100%;min-width:0}
+#proPanel button{font-size:12px;white-space:normal}
+#proPanel details{border-top:1px solid #ffffff17;margin-top:7px}
+#proMsg{font-size:12px;line-height:1.6;overflow-wrap:anywhere;max-height:210px;overflow:auto}
+</style>
+<div id="proPanel">
+<label for="freedom">Libertad armónica</label>
+<select id="freedom"><option value="safe" selected>Seguro · consonancia</option><option value="creative">Creativo · tensiones controladas</option><option value="experimental">Experimental · cromatismos</option></select>
+<label>Composición</label>
+<select id="engine"><option value="auto">Motivos y armonía del género</option><option value="cycle">Motivos sobre el ciclo activo</option><option value="genre">Técnicas urbanas originales</option></select>
+<details id="fusion">
+<summary>Identidad y fusión</summary>
+<div class="hint" id="blendInfo"></div>
+<label class="toggle-line"><input id="previewBass" type="checkbox" checked> Escuchar el bajo al probar ideas</label>
+<label class="ctl">Principal<input type="range" id="weight1" value="100"><output>100</output></label>
+<select id="genre2" aria-label="Segundo género"></select>
+<label class="ctl">Segundo<input type="range" id="weight2" value="30"><output>30</output></label>
+<select id="genre3" aria-label="Tercer género"></select>
+<label class="ctl">Tercero<input type="range" id="weight3" value="20"><output>20</output></label>
+<div class="hint">Los pesos se normalizan al 100 %. Una función asignada conserva su propio género.</div>
+<div class="field-grid">
+<div><label>Melodía</label><select id="roleLead"></select></div><div><label>Bajo</label><select id="roleBass"></select></div>
+<div><label>Acordes</label><select id="roleChords"></select></div><div><label>Contramelodía</label><select id="roleCounter"></select></div>
+<div><label>Motivo</label><select id="motifBars"><option value="0">Del perfil</option><option value="1">1 compás</option><option value="2">2 compases</option><option value="4">4 compases</option></select></div>
+<div><label>Registro relativo</label><select id="identityRegister"><option value="0">Del perfil</option><option value="-5">−5 semitonos</option><option value="5">+5 semitonos</option></select></div>
+</div>
+<div class="buttons"><button id="preferScale">Escala sugerida</button><button id="recommendVoice">Timbre sugerido</button></div>
+<label class="ctl">Armonía jazz %<input id="jazzWeight" type="range" value="0"><output>0</output></label>
+<label>Carácter del dembow</label>
+<select id="dembowCharacter"><option value="street">Callejero</option><option value="happy">Alegre</option><option value="hard">Agresivo</option><option value="comic">Cómico</option></select>
+<label>Guardar una variación de esta mezcla</label>
+<input id="mixName" type="text" maxlength="45" placeholder="Nombre del perfil">
+<div class="buttons"><button id="saveMix">Guardar perfil</button><button id="loadMix">Cargar perfil</button></div>
+<select id="mixPresets" aria-label="Perfiles guardados"></select>
+<details><summary>Crear género desde el principal</summary>
+<div class="hint">Copia el perfil actual y edita sus dos células. Separa las células con /. El bajo y la armonía heredan el estilo original.</div>
+<button id="copyCells">Copiar células</button>
+<label>Nombre nuevo</label><input id="customName" type="text" maxlength="45">
+<label>Ataques en 16 posiciones (0–15)</label><input id="customRhythm" type="text" maxlength="120">
+<label>Pasos en grados por ataque (−7 a 7)</label><input id="customSteps" type="text" maxlength="120">
+<button id="addGenre">Crear y seleccionar género</button>
+</details>
+</details>
+<details id="personal">
+<summary>Jabreu Music · Preferencias</summary>
+<div class="hint">Marca el lienzo actual o analiza un MIDI propio. Se guardan estadísticas en este navegador. El archivo no se guarda ni se envía.</div>
+<div class="buttons"><button id="likeSong">★ Favorita</button><button id="rejectSong">Rechazar</button></div>
+<label class="ctl">Influencia<input id="personalWeight" type="range" value="60"><output>60</output></label>
+<button id="learnMidi">Aprender de MIDI…</button>
+<input type="file" id="personalMidi" hidden accept=".mid,.midi">
+<div class="hint" id="personalInfo"></div>
+<div class="buttons"><button id="favoriteMix">Usar mezcla favorita</button><button id="forget">Borrar aprendizaje</button></div>
+</details>
+<div class="field-grid"><div><label>Emoción A</label><select id="emo"></select></div><div><label>Emoción B</label><select id="emo2"></select></div></div>
+<label class="ctl">Mezcla B<input id="blend" type="range" value="25"><output>25</output></label>
+<details><summary>Forma y expresión</summary>
+<div class="field-grid"><div><label>Semilla</label><input id="seed" type="number" value="417"></div><div><label>Forma</label><select id="form"></select></div>
+<div><label>Compás</label><select id="meter"></select></div><div><label>Subdivisión</label><select id="division"><option>Binaria</option><option>Ternaria</option></select></div>
+<div><label>Modulación · nueva armonía</label><select id="modulate"></select></div><div><label>Octava del bajo</label><select id="lowOct"><option>0</option><option>-1</option><option>1</option></select></div></div>
+<label class="toggle-line"><input id="useInv" type="checkbox"> Bajo con inversiones</label>
+<label class="ctl">Swing<input id="swing" type="range" value="10"><output>10</output></label>
+<div id="complexity"></div><button id="newSeed">Cambiar semilla</button>
+</details>
+<details><summary>Asistente y región</summary>
+<div class="field-grid"><div><label>Desde compás</label><input id="beginBar" type="number" min="1" value="1"></div><div><label>Hasta compás</label><input id="endBar" type="number" min="1" value="2"></div></div>
+<div class="buttons"><button id="lockRegion">Fijar / soltar frase</button><button id="regenRegion">Regenerar región</button></div>
+<div class="buttons"><button id="lockSingle">Fijar / soltar nota</button><button id="applyVelocity">Aplicar velocidad</button></div>
+<label class="ctl">Velocidad MIDI<input type="range" min="1" max="127" value="90" id="dynamic"><output>90</output></label>
+<label>Instrumento de sección</label><select id="sectionTrack"></select>
+<select id="action"></select><button id="tryAction">Proponer en el banco</button>
+</details>
+<details><summary>Análisis y reharmonización</summary>
+<button id="analyze">Analizar y proponer tres ciclos</button>
+<div class="field-grid"><div><label>Tónica destino</label><select id="dest"></select></div><div><label>Modo destino</label><select id="destMode"></select></div></div>
+<select id="style"></select><button id="tryStyle">Probar armonía</button>
+</details>
+<details><summary>Exportación avanzada</summary>
+<select id="fileType"></select><button id="saveFile">Descargar ↓</button>
+</details>
+<div id="proMsg" role="status"></div></div>

@@ -1,0 +1,10 @@
+# SoundFonts locales (527 MB - se cargan desde el equipo del usuario)
+INSTRUMENTS/
+*.sf2
+*.SF2
+
+# Audio de referencia pesado y temporales
+*.wav
+node_modules/
+.DS_Store
+Thumbs.db

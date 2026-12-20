@@ -1,0 +1,308 @@
+{
+  "profiles": 23,
+  "projects": 138,
+  "accepted": 138,
+  "candidates": 1104,
+  "bass": 6768,
+  "layers": 24252,
+  "compared": [
+    {
+      "seed": 417,
+      "unique": 23,
+      "rhythms": 23
+    },
+    {
+      "seed": 418,
+      "unique": 23,
+      "rhythms": 23
+    },
+    {
+      "seed": 419,
+      "unique": 23,
+      "rhythms": 23
+    },
+    {
+      "seed": 420,
+      "unique": 23,
+      "rhythms": 23
+    },
+    {
+      "seed": 421,
+      "unique": 23,
+      "rhythms": 23
+    },
+    {
+      "seed": 422,
+      "unique": 23,
+      "rhythms": 23
+    }
+  ],
+  "details": {
+    "dembow": {
+      "notes": 20,
+      "range": [
+        62,
+        70
+      ],
+      "rests": 69,
+      "sync": 70,
+      "chords": "Dm7 | Dm7 | Gm | Dm",
+      "slides": 0
+    },
+    "trap": {
+      "notes": 13,
+      "range": [
+        74,
+        86
+      ],
+      "rests": 20,
+      "sync": 54,
+      "chords": "Dm | A | Dm",
+      "slides": 0
+    },
+    "atlanta": {
+      "notes": 14,
+      "range": [
+        74,
+        84
+      ],
+      "rests": 62,
+      "sync": 57,
+      "chords": "Dm7 | C7 | Dm7 | Dm7",
+      "slides": 0
+    },
+    "detroit": {
+      "notes": 26,
+      "range": [
+        62,
+        73
+      ],
+      "rests": 70,
+      "sync": 85,
+      "chords": "Dm7 | Edim | A | Dm7",
+      "slides": 0
+    },
+    "drill": {
+      "notes": 17,
+      "range": [
+        50,
+        60
+      ],
+      "rests": 64,
+      "sync": 65,
+      "chords": "Dm7 | C7 | A# | Dm",
+      "slides": 11
+    },
+    "nydrill": {
+      "notes": 19,
+      "range": [
+        62,
+        74
+      ],
+      "rests": 49,
+      "sync": 37,
+      "chords": "Dm | A | Dm",
+      "slides": 15
+    },
+    "reggaeton": {
+      "notes": 18,
+      "range": [
+        60,
+        72
+      ],
+      "rests": 34,
+      "sync": 61,
+      "chords": "Dm | Gm | C | Dm",
+      "slides": 0
+    },
+    "modern": {
+      "notes": 17,
+      "range": [
+        70,
+        77
+      ],
+      "rests": 5,
+      "sync": 53,
+      "chords": "Dm | Am7 | A# | Dm",
+      "slides": 0
+    },
+    "dancehall": {
+      "notes": 15,
+      "range": [
+        62,
+        70
+      ],
+      "rests": 54,
+      "sync": 87,
+      "chords": "Dm | Dm | Gm | Dm",
+      "slides": 0
+    },
+    "reggae": {
+      "notes": 16,
+      "range": [
+        53,
+        65
+      ],
+      "rests": 36,
+      "sync": 100,
+      "chords": "Dm7 | Gm7 | C7 | Dm7",
+      "slides": 0
+    },
+    "boombap": {
+      "notes": 16,
+      "range": [
+        53,
+        69
+      ],
+      "rests": 48,
+      "sync": 75,
+      "chords": "Dm | A7 | A | Dm",
+      "slides": 0
+    },
+    "gfunk": {
+      "notes": 21,
+      "range": [
+        77,
+        89
+      ],
+      "rests": 21,
+      "sync": 81,
+      "chords": "Dm7 | A | Dm7",
+      "slides": 0
+    },
+    "jersey": {
+      "notes": 25,
+      "range": [
+        69,
+        76
+      ],
+      "rests": 72,
+      "sync": 60,
+      "chords": "Dm | C | Dm | Dm7",
+      "slides": 0
+    },
+    "afrobeat": {
+      "notes": 24,
+      "range": [
+        57,
+        69
+      ],
+      "rests": 61,
+      "sync": 92,
+      "chords": "Dm7 | Gm7 | A7 | Dm7",
+      "slides": 0
+    },
+    "afro": {
+      "notes": 22,
+      "range": [
+        65,
+        76
+      ],
+      "rests": 33,
+      "sync": 73,
+      "chords": "Dm7 | Dm7 | Am7 | Dm7",
+      "slides": 0
+    },
+    "amapiano": {
+      "notes": 16,
+      "range": [
+        64,
+        72
+      ],
+      "rests": 19,
+      "sync": 88,
+      "chords": "Dm | Am7 | A7 | Dm",
+      "slides": 0
+    },
+    "trapsoul": {
+      "notes": 19,
+      "range": [
+        62,
+        77
+      ],
+      "rests": 5,
+      "sync": 68,
+      "chords": "Dm | F | A# | Dm",
+      "slides": 0
+    },
+    "pluggnb": {
+      "notes": 25,
+      "range": [
+        74,
+        91
+      ],
+      "rests": 33,
+      "sync": 68,
+      "chords": "Dm | A7 | A7 | Dm",
+      "slides": 0
+    },
+    "phonk": {
+      "notes": 23,
+      "range": [
+        57,
+        64
+      ],
+      "rests": 60,
+      "sync": 65,
+      "chords": "Dm | Edim | A | Dm7",
+      "slides": 0
+    },
+    "latinfunk": {
+      "notes": 27,
+      "range": [
+        62,
+        73
+      ],
+      "rests": 62,
+      "sync": 63,
+      "chords": "Dm | Gm | A | Dm7",
+      "slides": 0
+    },
+    "merengue": {
+      "notes": 39,
+      "range": [
+        65,
+        82
+      ],
+      "rests": 46,
+      "sync": 59,
+      "chords": "Dm | C | A# | Dm7",
+      "slides": 0
+    },
+    "bachata": {
+      "notes": 27,
+      "range": [
+        72,
+        84
+      ],
+      "rests": 18,
+      "sync": 74,
+      "chords": "Dm7 | Dm7 | Am7 | Dm7",
+      "slides": 0
+    },
+    "experimental": {
+      "notes": 18,
+      "range": [
+        53,
+        69
+      ],
+      "rests": 47,
+      "sync": 94,
+      "chords": "Dm | A7 | Dm",
+      "slides": 0
+    }
+  },
+  "top3": 138,
+  "top1": 138,
+  "personal": {
+    "midi": 152,
+    "bass": 46,
+    "chords": 9,
+    "changedOf12": 1
+  },
+  "mix": {
+    "dembow": 6,
+    "dancehall": 3,
+    "gfunk": 1
+  }
+}

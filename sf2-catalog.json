@@ -1,0 +1,6669 @@
+{
+ "banks": [
+  {
+   "file": "Organ Church (1,922KB).sf2",
+   "name": "01 Pianos y organos/Organo de iglesia - Cathedral.sf2",
+   "sha": "899cda8d41baf3d01a0c0428ef0b2f812805354727f7101ec8bab7d64d6fe570",
+   "size": 1967682,
+   "presets": [
+    {
+     "name": "Church Organ (GM)",
+     "bank": 0,
+     "number": 19,
+     "min": 9,
+     "max": 101
+    },
+    {
+     "name": "Cathedral Organ 1",
+     "bank": 0,
+     "number": 3,
+     "min": 9,
+     "max": 101
+    },
+    {
+     "name": "Organ w/Pedals",
+     "bank": 0,
+     "number": 2,
+     "min": 9,
+     "max": 101
+    },
+    {
+     "name": "Bass Pedals",
+     "bank": 0,
+     "number": 1,
+     "min": 9,
+     "max": 43
+    },
+    {
+     "name": "Church Organ 1",
+     "bank": 0,
+     "number": 0,
+     "min": 33,
+     "max": 101
+    }
+   ]
+  },
+  {
+   "file": "Piano Korg Triton.SF2",
+   "name": "01 Pianos y organos/Piano - Korg Triton.sf2",
+   "sha": "f9c6b21cf495757c66807eb9c7e1830473e4f5944aded7f1346517c8a5e7b631",
+   "size": 3657526,
+   "presets": [
+    {
+     "name": "Piano Korg Triton",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "RolandNicePiano.sf2",
+   "name": "01 Pianos y organos/Piano - Roland Nice.sf2",
+   "sha": "e5c448f75b8abed9ca54a5f8024610f89b726901e9e765c9b322d3d6d1e62241",
+   "size": 6540162,
+   "presets": [
+    {
+     "name": "Nice Piano",
+     "bank": 0,
+     "number": 1,
+     "min": 24,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "AI-APiano02trans.SF2",
+   "name": "01 Pianos y organos/Piano acustico - AI APiano 02.sf2",
+   "sha": "e283dab9ccfada3a38e4022f13fb01e227b2d6ee4a6695e1d75a30c6406905b7",
+   "size": 12859184,
+   "presets": [
+    {
+     "name": "AI-APiano02",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Motif Piano.SF2",
+   "name": "01 Pianos y organos/Piano de cola - Motif.sf2",
+   "sha": "dea3b561883a809c5b8e28e14267287fa4f545422f573339e70e5c3b94c65d7b",
+   "size": 12625072,
+   "presets": [
+    {
+     "name": "Sustained Grand.",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "Grand Piano.",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "Sustained Bright.",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "Bright Piano.",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "file": "SquarishLead.sf2",
+   "name": "02 Sintetizadores/Lead - Squarish.sf2",
+   "sha": "e06b0dd24cd139d94522819e36a82b7d5e6c369e2c299e754ae8f6e0b321e877",
+   "size": 1098,
+   "presets": [
+    {
+     "name": "SquarishLead",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Crunk [moog]2007.with.sustain.sf2",
+   "name": "02 Sintetizadores/Moog - Crunk Sustain 2007.sf2",
+   "sha": "c035ea938b6d4e5adcf25f1b483a8ffa2cf4f2dc4ee29e40a60b5d72f15957a7",
+   "size": 7604466,
+   "presets": [
+    {
+     "name": "Crunk",
+     "bank": 0,
+     "number": 0,
+     "min": 24,
+     "max": 96
+    }
+   ]
+  },
+  {
+   "file": "obxa.sf2",
+   "name": "02 Sintetizadores/OB-Xa - Brass y barridos.sf2",
+   "sha": "b3eeda195b2f4ab2dc15903f7efbf6d89015b236ec547c2d1bc440723c87119a",
+   "size": 6547842,
+   "presets": [
+    {
+     "name": "OB Filter Brass",
+     "bank": 0,
+     "number": 0,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Filter Sweep",
+     "bank": 0,
+     "number": 1,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Filter S & H",
+     "bank": 0,
+     "number": 2,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Brass Mod",
+     "bank": 0,
+     "number": 3,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Sweep Mod",
+     "bank": 0,
+     "number": 4,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Bright Filter",
+     "bank": 0,
+     "number": 5,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Bright Sweep",
+     "bank": 0,
+     "number": 6,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Bright S & H",
+     "bank": 0,
+     "number": 7,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Fat OB Brass",
+     "bank": 0,
+     "number": 8,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Fat OB Sweep",
+     "bank": 0,
+     "number": 9,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Fat OB S & H",
+     "bank": 0,
+     "number": 10,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Hi Res OB Brass",
+     "bank": 0,
+     "number": 11,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Sparkle Synth",
+     "bank": 0,
+     "number": 12,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB SparkleSynth2",
+     "bank": 0,
+     "number": 13,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Sweeper",
+     "bank": 0,
+     "number": 18,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Sweeper 2",
+     "bank": 0,
+     "number": 19,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OB Sweeper 3",
+     "bank": 0,
+     "number": 20,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "EErie OB",
+     "bank": 0,
+     "number": 24,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "EErie OB-2",
+     "bank": 0,
+     "number": 25,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "SynthStringBrass",
+     "bank": 0,
+     "number": 26,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OberMoog Fifths",
+     "bank": 0,
+     "number": 27,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Punchy Analog",
+     "bank": 0,
+     "number": 29,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Punchy Analog 2",
+     "bank": 0,
+     "number": 30,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OBxa Brass",
+     "bank": 0,
+     "number": 116,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OBxa Sweep",
+     "bank": 0,
+     "number": 117,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "OBxa Sample&Hold",
+     "bank": 0,
+     "number": 118,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "ResPressureBrass",
+     "bank": 0,
+     "number": 119,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "ResPressureSweep",
+     "bank": 0,
+     "number": 120,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "ResPressure S&H",
+     "bank": 0,
+     "number": 121,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Res Brass",
+     "bank": 0,
+     "number": 122,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Res Sweep",
+     "bank": 0,
+     "number": 123,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Res S&H",
+     "bank": 0,
+     "number": 124,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Brass Double",
+     "bank": 0,
+     "number": 125,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "Sweep Double",
+     "bank": 0,
+     "number": 126,
+     "min": 24,
+     "max": 108
+    },
+    {
+     "name": "S & H Double",
+     "bank": 0,
+     "number": 127,
+     "min": 24,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Arco Strings.SF2",
+   "name": "03 Cuerdas/Arco - Variaciones.sf2",
+   "sha": "21ea2ec2cf37ab0cf88ea948116762b0a73d13bec0422d1252a1ed9ffdc00011",
+   "size": 1670506,
+   "presets": [
+    {
+     "name": "Arco Strings",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Wet Strings",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Dry Strings",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Chorus Strings",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slow Strings",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slower Strings",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slower Chorus",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slowest Strings",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sombre Strings",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sombre Chorus",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bright & Sombre",
+     "bank": 0,
+     "number": 10,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Arco Octaves",
+     "bank": 0,
+     "number": 11,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Octave Sweep",
+     "bank": 0,
+     "number": 12,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Oct Filter Sweep",
+     "bank": 0,
+     "number": 13,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Strings of Doom",
+     "bank": 0,
+     "number": 14,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "X-Strings",
+     "bank": 0,
+     "number": 15,
+     "min": 0,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Strings Kurzweil 32khz (973KB).SF2",
+   "name": "03 Cuerdas/Cuerdas - Kurzweil PC88.sf2",
+   "sha": "55c83d96d8aed8491712bc82b12f865a9e5e9c67002bcd9fcae5c29351e5e9c7",
+   "size": 996160,
+   "presets": [
+    {
+     "name": "PC88 Slow Strings",
+     "bank": 0,
+     "number": 1,
+     "min": 36,
+     "max": 127
+    },
+    {
+     "name": "PC88 Marcato Strings",
+     "bank": 0,
+     "number": 0,
+     "min": 36,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Genycis Orchestrings.SF2",
+   "name": "03 Cuerdas/Cuerdas orquestales - Genycis.sf2",
+   "sha": "56e5bb11f141f9d15637e0064238cc523b4ee0964256795e5a036122634c475e",
+   "size": 4979124,
+   "presets": [
+    {
+     "name": "Genycis Orchestrings",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "SymphonicStrings.SF2",
+   "name": "03 Cuerdas/Cuerdas sinfonicas.sf2",
+   "sha": "e536f84c2e692ca5ff75c54a8a3ab2e942a0202a41680ce4436645f3775f47f4",
+   "size": 364682,
+   "presets": [
+    {
+     "name": "Synphonic Strings",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Concerto Cello (2,261KB).sf2",
+   "name": "03 Cuerdas/Ensamble de cuerdas - Concerto Cello.sf2",
+   "sha": "a3b91eb6c8aa61660944d49d08cfd508491bd7a6c8127c5f7d25d14683703fb3",
+   "size": 2314690,
+   "presets": [
+    {
+     "name": "Concerto",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "198_Legato_strings.sf2",
+   "name": "03 Cuerdas/Legato - 198.sf2",
+   "sha": "b86ec19a7d707c18782fbe7341eb36a6d5b6eff6430c27bb9c95ebcadb0269a9",
+   "size": 1690394,
+   "presets": [
+    {
+     "name": "Legato strings",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Strings Legato Korg Triton.SF2",
+   "name": "03 Cuerdas/Legato - Korg Triton.sf2",
+   "sha": "a5495dda371720bde95702b0ae060753772c6c50d1d63be262313f15677d9843",
+   "size": 3160560,
+   "presets": [
+    {
+     "name": "Strings Legato Korg",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "RolandMarcatoStrings.sf2",
+   "name": "03 Cuerdas/Marcato - Roland.sf2",
+   "sha": "82d222f4e4b886695990794c44b7e50b7216ec187c8174922bb7372fde199210",
+   "size": 6841602,
+   "presets": [
+    {
+     "name": "Roland FastAttacks",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Big Marc!",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Lower Marc!!",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Oct Marcato",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Marcato Cb",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Marcato Vc",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Marcato Vcs",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Marcato Vas",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Roland Marcato Vls",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Pizzicato (3).sf2",
+   "name": "03 Cuerdas/Pizzicato - Ensamble 01.sf2",
+   "sha": "9c89b6600def482644dcb8f3169bba66e120cd3aed9a96fb497ea5360be03f73",
+   "size": 335698,
+   "presets": [
+    {
+     "name": "Pizzicato 1",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Pizzicato (2).sf2",
+   "name": "03 Cuerdas/Pizzicato - Viola.sf2",
+   "sha": "c7298734b978d68f6fcb4e106e1825fd1473ba75745bfff925091a6699f1434d",
+   "size": 134762,
+   "presets": [
+    {
+     "name": "Viola Pizzicato",
+     "bank": 0,
+     "number": 107,
+     "min": 48,
+     "max": 96
+    }
+   ]
+  },
+  {
+   "file": "SJO - Violin Pizzicato.sf2",
+   "name": "03 Cuerdas/Pizzicato - Violin SJO.sf2",
+   "sha": "68bacf62002e86ab1cd2642b4e998e25a6303bf09bb07ef8586c405fcb746583",
+   "size": 197516,
+   "presets": [
+    {
+     "name": "Violin Pizzicato",
+     "bank": 0,
+     "number": 103,
+     "min": 43,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Waka Packs (2).SF2",
+   "name": "03 Cuerdas/Pizzicato ligero - Waka 02.sf2",
+   "sha": "462fa58f7a8f2042a2e0b597abe9fc9986615923997d6630e234cca2d7c8c912",
+   "size": 249360,
+   "presets": [
+    {
+     "name": "Trad Pizz lite",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Papelmedia_Strings_Tremolo.sf2",
+   "name": "03 Cuerdas/Tremolo - Papelmedia.sf2",
+   "sha": "cf723be80f6f7dda31f1dd900fcba89f56c5bbecdf4c07f4cc2479256f517cc6",
+   "size": 6067794,
+   "presets": [
+    {
+     "name": "Tremolo strings",
+     "bank": 0,
+     "number": 44,
+     "min": 36,
+     "max": 96
+    }
+   ]
+  },
+  {
+   "file": "Tremolande.sf2",
+   "name": "03 Cuerdas/Tremolo - Tremolande.sf2",
+   "sha": "43efb3436a8681bd3043a0ac5334f0c1e3f0ece438e4669af12c1006f806981d",
+   "size": 415556,
+   "presets": [
+    {
+     "name": "Tremolande",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "STRGS~D7.SF2",
+   "name": "04 Orquesta/Cuerdas y flautas.sf2",
+   "sha": "8ce8ec401c0de00717e23877f8293f20c9ca7a811276d48f5ba660555f96b2a0",
+   "size": 588138,
+   "presets": [
+    {
+     "name": "Strgs&Flutes",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Pyrex Strings.sf2",
+   "name": "04 Orquesta/Cuerdas y metales - Pyrex.sf2",
+   "sha": "f60214f6c94e6c855335e0e21b49a6c1369b93d006dabc9ca8aecd97c72dc85e",
+   "size": 7969032,
+   "presets": [
+    {
+     "name": "Trombone",
+     "bank": 0,
+     "number": 44,
+     "min": 48,
+     "max": 89
+    },
+    {
+     "name": "Combo Brass",
+     "bank": 0,
+     "number": 45,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pizz Octaves Combo",
+     "bank": 0,
+     "number": 38,
+     "min": 0,
+     "max": 91
+    },
+    {
+     "name": "French Horn",
+     "bank": 0,
+     "number": 43,
+     "min": 0,
+     "max": 84
+    },
+    {
+     "name": "Tuba",
+     "bank": 0,
+     "number": 42,
+     "min": 0,
+     "max": 77
+    },
+    {
+     "name": "mf Trumpet",
+     "bank": 0,
+     "number": 41,
+     "min": 48,
+     "max": 108
+    },
+    {
+     "name": "Layered Solo Strings",
+     "bank": 0,
+     "number": 22,
+     "min": 0,
+     "max": 91
+    },
+    {
+     "name": "Octave Strings",
+     "bank": 0,
+     "number": 21,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Timpani & Crash",
+     "bank": 0,
+     "number": 40,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Carillon Bells",
+     "bank": 0,
+     "number": 39,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pizz Bass",
+     "bank": 0,
+     "number": 37,
+     "min": 0,
+     "max": 84
+    },
+    {
+     "name": "Pizz Celi",
+     "bank": 0,
+     "number": 36,
+     "min": 0,
+     "max": 84
+    },
+    {
+     "name": "Pizz Viola",
+     "bank": 0,
+     "number": 35,
+     "min": 43,
+     "max": 88
+    },
+    {
+     "name": "Pizz Violin",
+     "bank": 0,
+     "number": 34,
+     "min": 55,
+     "max": 97
+    },
+    {
+     "name": "Cello",
+     "bank": 0,
+     "number": 33,
+     "min": 0,
+     "max": 72
+    },
+    {
+     "name": "Viola",
+     "bank": 0,
+     "number": 32,
+     "min": 43,
+     "max": 88
+    },
+    {
+     "name": "Violin",
+     "bank": 0,
+     "number": 31,
+     "min": 55,
+     "max": 108
+    },
+    {
+     "name": "Contra Basoon",
+     "bank": 0,
+     "number": 30,
+     "min": 34,
+     "max": 67
+    },
+    {
+     "name": "Bassoon",
+     "bank": 0,
+     "number": 29,
+     "min": 34,
+     "max": 79
+    },
+    {
+     "name": "Clarinet",
+     "bank": 0,
+     "number": 28,
+     "min": 48,
+     "max": 91
+    },
+    {
+     "name": "E. Horn",
+     "bank": 0,
+     "number": 27,
+     "min": 48,
+     "max": 76
+    },
+    {
+     "name": "Oboe",
+     "bank": 0,
+     "number": 26,
+     "min": 58,
+     "max": 91
+    },
+    {
+     "name": "Piccolo",
+     "bank": 0,
+     "number": 25,
+     "min": 62,
+     "max": 96
+    },
+    {
+     "name": "Flute",
+     "bank": 0,
+     "number": 24,
+     "min": 60,
+     "max": 96
+    },
+    {
+     "name": "Modern Symphony",
+     "bank": 0,
+     "number": 23,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Fourth Symphony",
+     "bank": 0,
+     "number": 13,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Third Symphony",
+     "bank": 0,
+     "number": 12,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Wind Bed 3",
+     "bank": 0,
+     "number": 20,
+     "min": 0,
+     "max": 91
+    },
+    {
+     "name": "New Orch Pad",
+     "bank": 0,
+     "number": 15,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Wind Bed 2",
+     "bank": 0,
+     "number": 19,
+     "min": 0,
+     "max": 91
+    },
+    {
+     "name": "Lead Wind & Strings",
+     "bank": 0,
+     "number": 11,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Wind Bed 1",
+     "bank": 0,
+     "number": 18,
+     "min": 0,
+     "max": 91
+    },
+    {
+     "name": "Lead Horn & Strings",
+     "bank": 0,
+     "number": 10,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Flute Bed 2",
+     "bank": 0,
+     "number": 17,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Lead String & Strngs",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Flute Bed 1",
+     "bank": 0,
+     "number": 16,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Brass Orch Pad",
+     "bank": 0,
+     "number": 14,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Harp & Strings",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Second Symphony",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Stereo Harp",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "F. Horn & Winds",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "F. Horn Section",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Chamber 3",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Chamber 2",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Chamber 1",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "First Symphony",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 103
+    }
+   ]
+  },
+  {
+   "file": "Orchestra_Combo.sf2",
+   "name": "04 Orquesta/Orchestra Combo.sf2",
+   "sha": "c05f3ec089e2fb0c4b15cebfd03f47d6fa79047a79dee5b500e5683ce9534a16",
+   "size": 5156006,
+   "presets": [
+    {
+     "name": "Orch Percussion",
+     "bank": 0,
+     "number": 20,
+     "min": 36,
+     "max": 108
+    },
+    {
+     "name": "Timpani",
+     "bank": 0,
+     "number": 19,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Piccolo",
+     "bank": 0,
+     "number": 18,
+     "min": 60,
+     "max": 96
+    },
+    {
+     "name": "Flute",
+     "bank": 0,
+     "number": 17,
+     "min": 60,
+     "max": 96
+    },
+    {
+     "name": "Contrabassoon",
+     "bank": 0,
+     "number": 16,
+     "min": 34,
+     "max": 67
+    },
+    {
+     "name": "Bassoon",
+     "bank": 0,
+     "number": 15,
+     "min": 34,
+     "max": 79
+    },
+    {
+     "name": "Bass Clarinet",
+     "bank": 0,
+     "number": 14,
+     "min": 46,
+     "max": 77
+    },
+    {
+     "name": "Clarinet",
+     "bank": 0,
+     "number": 13,
+     "min": 48,
+     "max": 91
+    },
+    {
+     "name": "Oboe",
+     "bank": 0,
+     "number": 12,
+     "min": 58,
+     "max": 91
+    },
+    {
+     "name": "English Horn",
+     "bank": 0,
+     "number": 11,
+     "min": 52,
+     "max": 82
+    },
+    {
+     "name": "Pizz Violins",
+     "bank": 0,
+     "number": 10,
+     "min": 43,
+     "max": 108
+    },
+    {
+     "name": "Pizz Violas",
+     "bank": 0,
+     "number": 9,
+     "min": 48,
+     "max": 96
+    },
+    {
+     "name": "Pizz Celli",
+     "bank": 0,
+     "number": 8,
+     "min": 36,
+     "max": 84
+    },
+    {
+     "name": "Pizz Basses",
+     "bank": 0,
+     "number": 7,
+     "min": 36,
+     "max": 84
+    },
+    {
+     "name": "Arco Violins",
+     "bank": 0,
+     "number": 6,
+     "min": 48,
+     "max": 96
+    },
+    {
+     "name": "Arco Violas",
+     "bank": 0,
+     "number": 5,
+     "min": 48,
+     "max": 96
+    },
+    {
+     "name": "Arco Celli",
+     "bank": 0,
+     "number": 4,
+     "min": 36,
+     "max": 84
+    },
+    {
+     "name": "Arco Basses",
+     "bank": 0,
+     "number": 3,
+     "min": 36,
+     "max": 84
+    },
+    {
+     "name": "Section Horns",
+     "bank": 0,
+     "number": 2,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Section Winds",
+     "bank": 0,
+     "number": 1,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Section Strings",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 103
+    }
+   ]
+  },
+  {
+   "file": "Orchestral Essentials.SF2",
+   "name": "04 Orquesta/Orchestral Essentials.sf2",
+   "sha": "08b6e2ff6b13475fce6659c1eb13367fe491a6e4e77de385b6a1acdc5440e715",
+   "size": 7560232,
+   "presets": [
+    {
+     "name": "Cor Anglais",
+     "bank": 0,
+     "number": 11,
+     "min": 40,
+     "max": 77
+    },
+    {
+     "name": "Oboe",
+     "bank": 0,
+     "number": 10,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Trumpet",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Timpani",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Harp",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Strings (Pizz)",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Strings (Tremelo)",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "Guitar (Nylon)",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Tubular Bell",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Vibes",
+     "bank": 0,
+     "number": 2,
+     "min": 36,
+     "max": 96
+    },
+    {
+     "name": "Glockenspiel",
+     "bank": 0,
+     "number": 1,
+     "min": 53,
+     "max": 96
+    },
+    {
+     "name": "Celesta",
+     "bank": 0,
+     "number": 0,
+     "min": 36,
+     "max": 96
+    }
+   ]
+  },
+  {
+   "file": "Zemljak_Overture.sf2",
+   "name": "04 Orquesta/Overture - Zemljak.sf2",
+   "sha": "8d0ea97f35b8d66f5165c3cbea6e46b4b3f5e8c5b58e469d3499f48d71f36ca0",
+   "size": 1133162,
+   "presets": [
+    {
+     "name": "Full",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Soft",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Light",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "philharmonic2.SF2",
+   "name": "04 Orquesta/Philharmonic 2.sf2",
+   "sha": "6502a5e472a4da021068bce297dbf0e93cc23c267c2801a6b048e26b01ff8cb5",
+   "size": 78925294,
+   "presets": [
+    {
+     "name": "Cornet",
+     "bank": 0,
+     "number": 12,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trem Strings",
+     "bank": 0,
+     "number": 11,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Orch Batterie",
+     "bank": 128,
+     "number": 0,
+     "min": 0,
+     "max": 91
+    },
+    {
+     "name": "Steinway Grand",
+     "bank": 0,
+     "number": 10,
+     "min": 19,
+     "max": 108
+    },
+    {
+     "name": "Cadenza Violin",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Oboe",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "Wet Flute #1",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 72
+    },
+    {
+     "name": "French Horns",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 96
+    },
+    {
+     "name": "MW's French Horns",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 112
+    },
+    {
+     "name": "MW's Trombones",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "MW'S Trumpets",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Timpani All",
+     "bank": 0,
+     "number": 2,
+     "min": 32,
+     "max": 103
+    },
+    {
+     "name": "Cadenza Strings",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Cadenza Slow Strings",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "The Runners Soundfont (2).sf2",
+   "name": "05 Metales/Ensamble de metales - ZSF y The Runners.sf2",
+   "sha": "b8d30a291622a61cd420922b99cd8d04ef703f53bbb4c253d88b6422af93240d",
+   "size": 10603796,
+   "presets": [
+    {
+     "name": "061",
+     "bank": 0,
+     "number": 61,
+     "min": 0,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "RolandOrchestralBrass.SF2",
+   "name": "05 Metales/Metales orquestales - Roland.sf2",
+   "sha": "2771629efc667fb32fb0e120c2a6c25c3951f75c38720ec2908f3b19bec9fb87",
+   "size": 14131472,
+   "presets": [
+    {
+     "name": "RolandMcArthurBrs",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Trumpets+Trombones",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Trombones",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Trumpets",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Orchestral Brass 1",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "FF Brass 1",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "PYREX BRASS.sf2",
+   "name": "05 Metales/Trombones y metales - Pyrex.sf2",
+   "sha": "f4a5a7c9a2017b22ed6fdb56959cb7773ff04d6ac0d9e82740a50baf8d1408e1",
+   "size": 1084176,
+   "presets": [
+    {
+     "name": "Trombones 8va W",
+     "bank": 0,
+     "number": 19,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Trombones 8vb W",
+     "bank": 0,
+     "number": 18,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "THX Trombones W",
+     "bank": 0,
+     "number": 17,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Majestic Bones W",
+     "bank": 0,
+     "number": 16,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Pop Trombones W",
+     "bank": 0,
+     "number": 15,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Trombone Zombiez W",
+     "bank": 0,
+     "number": 14,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones S W",
+     "bank": 0,
+     "number": 13,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones V W",
+     "bank": 0,
+     "number": 12,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones R W",
+     "bank": 0,
+     "number": 11,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones W",
+     "bank": 0,
+     "number": 10,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Trombones 8vb",
+     "bank": 0,
+     "number": 8,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones S",
+     "bank": 0,
+     "number": 3,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones V",
+     "bank": 0,
+     "number": 2,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones R",
+     "bank": 0,
+     "number": 1,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hard Trombones",
+     "bank": 0,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Trombones 8va",
+     "bank": 0,
+     "number": 9,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Majestic Bones",
+     "bank": 0,
+     "number": 6,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "THX Trombones",
+     "bank": 0,
+     "number": 7,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Trombone Zombiez",
+     "bank": 0,
+     "number": 4,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Pop Trombones",
+     "bank": 0,
+     "number": 5,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Trumpet Langtons (691KB).SF2",
+   "name": "05 Metales/Trompeta - Langtons.sf2",
+   "sha": "8ef76862defd096f122932eabea6356d553f4f930cb47c391e10f6505836d343",
+   "size": 706640,
+   "presets": [
+    {
+     "name": "Trumpet",
+     "bank": 0,
+     "number": 0,
+     "min": 36,
+     "max": 96
+    }
+   ]
+  },
+  {
+   "file": "Choir Florestan Ahh (767KB).sf2",
+   "name": "06 Coros/Coro Ahh - Florestan.sf2",
+   "sha": "638286441fef010883cf253d5f6c61da680cdae2d63782870e083a2c0db6b5b6",
+   "size": 785466,
+   "presets": [
+    {
+     "name": "Florestan Ahh Choir",
+     "bank": 0,
+     "number": 52,
+     "min": 12,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Choir Ahhs.SF2",
+   "name": "06 Coros/Coro Ahh - Korg.sf2",
+   "sha": "f4ae4a1c4fb319b4dea9493e0d78473c44e862a9ac1ca2250126fde6035a4b32",
+   "size": 752822,
+   "presets": [
+    {
+     "name": "Korg Choir Ahhs",
+     "bank": 0,
+     "number": 52,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "702-BuenaStrat_Marshall.SF2",
+   "name": "07 Guitarras/Stratocaster - Buena Strat Marshall.sf2",
+   "sha": "ea42d5ed37d3baf296fa432731d3758a1fea7252c741e61c64b80f2d1cc4a66d",
+   "size": 688102,
+   "presets": [
+    {
+     "name": "Strat Marshall",
+     "bank": 0,
+     "number": 29,
+     "min": 17,
+     "max": 96
+    }
+   ]
+  },
+  {
+   "file": "RolandChurchBells.sf2",
+   "name": "08 Campanas y laminas/Campanas de iglesia - Roland.sf2",
+   "sha": "7c186606119944210a2d988c84b6bd3d10cf08aaaeb5cd52d3ca84d6fcd885eb",
+   "size": 3293372,
+   "presets": [
+    {
+     "name": "Roland Church Bells3",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Church Bells2",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Roland Church Bells1",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Bell Tone2",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Bell Tone1",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Proteus2 bells.Sf2",
+   "name": "08 Campanas y laminas/Campanas y percusion afinada - Proteus 2.sf2",
+   "sha": "dfd5cfaae941d534b80ef31ee8722119a348f57faff367dea976860e68a69589",
+   "size": 1114888,
+   "presets": [
+    {
+     "name": "Gong&Cymbal",
+     "bank": 0,
+     "number": 1,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Temple Block",
+     "bank": 0,
+     "number": 2,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Xylophone",
+     "bank": 0,
+     "number": 3,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Glockenspiel",
+     "bank": 0,
+     "number": 4,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Celesta",
+     "bank": 0,
+     "number": 5,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tubular Bells",
+     "bank": 0,
+     "number": 6,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Harp",
+     "bank": 0,
+     "number": 7,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Winter Sign",
+     "bank": 0,
+     "number": 8,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bell Ensemble",
+     "bank": 0,
+     "number": 9,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Marimbala",
+     "bank": 0,
+     "number": 10,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tinker Bell",
+     "bank": 0,
+     "number": 11,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Exotic Harp",
+     "bank": 0,
+     "number": 12,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bronze Pad",
+     "bank": 0,
+     "number": 13,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vibraphone",
+     "bank": 0,
+     "number": 14,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Infinite One",
+     "bank": 0,
+     "number": 15,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Shimmer Ways",
+     "bank": 0,
+     "number": 16,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Magic Bells",
+     "bank": 0,
+     "number": 17,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Reginatron",
+     "bank": 0,
+     "number": 18,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Sepulcher",
+     "bank": 0,
+     "number": 19,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Galapagos",
+     "bank": 0,
+     "number": 20,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Sardonicus",
+     "bank": 0,
+     "number": 21,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Sympathetic",
+     "bank": 0,
+     "number": 22,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Windchimes",
+     "bank": 0,
+     "number": 23,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Glitter God",
+     "bank": 0,
+     "number": 24,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Nice Night",
+     "bank": 0,
+     "number": 25,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Whistl'n Joe",
+     "bank": 0,
+     "number": 26,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Shimmer Attack",
+     "bank": 0,
+     "number": 27,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "HITSET3.SF2",
+   "name": "09 Impactos orquestales/Impactos - Hit Set 03.sf2",
+   "sha": "4a74d6f2a692ce2bb5caaf3406949f10fda33d23af1208263b31385093bcf3f1",
+   "size": 1197932,
+   "presets": [
+    {
+     "name": "hit21(s)",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit22(s)",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit23(s)",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit24(s)",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit25(s)",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit26(s)",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit27(s)",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit28(s)",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit29(s)",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit30(s)",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "HITSET4.SF2",
+   "name": "09 Impactos orquestales/Impactos - Hit Set 04.sf2",
+   "sha": "d1273abdfa962fdf6ae61ecae32142180e05abdde1ff349c8f053d0b4283c66e",
+   "size": 925500,
+   "presets": [
+    {
+     "name": "hit31(s)",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit32(s)",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit33(s)",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit34(s)",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit35(s)",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit36(s)",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit37(s)",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit38(s)",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit39(s)",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "hit40(s)",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Orchestra Hits.sf2",
+   "name": "09 Impactos orquestales/Impactos - Orchestra Hits.sf2",
+   "sha": "f0cae803d2f82b5e7d422625bb98efb16eeb4b26e61e9eaef6add445fe801408",
+   "size": 30362440,
+   "presets": [
+    {
+     "name": "Orchestra Hit",
+     "bank": 0,
+     "number": 55,
+     "min": 1,
+     "max": 127
+    }
+   ]
+  },
+  {
+   "file": "Boss DR550MKii Drum Kit.sf2",
+   "name": "10 Percusion/Bateria - Boss DR-550 MKII.sf2",
+   "sha": "3fb69e227efed0189711018362c254c9806f310b85189c168c04cd942a320a93",
+   "size": 1774614,
+   "presets": [
+    {
+     "name": "001",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "002",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "003",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "004",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "005",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "006",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "007",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "008",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "009",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "010",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "011",
+     "bank": 0,
+     "number": 10,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "012",
+     "bank": 1,
+     "number": 0,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "013",
+     "bank": 1,
+     "number": 1,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "014",
+     "bank": 1,
+     "number": 2,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "015",
+     "bank": 1,
+     "number": 3,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "016",
+     "bank": 1,
+     "number": 4,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "017",
+     "bank": 1,
+     "number": 5,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "018",
+     "bank": 1,
+     "number": 6,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "019",
+     "bank": 1,
+     "number": 7,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "020",
+     "bank": 1,
+     "number": 8,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "021",
+     "bank": 1,
+     "number": 9,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "022",
+     "bank": 1,
+     "number": 10,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "023",
+     "bank": 2,
+     "number": 0,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "024",
+     "bank": 2,
+     "number": 1,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "025",
+     "bank": 2,
+     "number": 2,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "026",
+     "bank": 2,
+     "number": 3,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "027",
+     "bank": 2,
+     "number": 4,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "028",
+     "bank": 2,
+     "number": 5,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "029",
+     "bank": 2,
+     "number": 6,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "030",
+     "bank": 2,
+     "number": 7,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "031",
+     "bank": 2,
+     "number": 8,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "032",
+     "bank": 2,
+     "number": 9,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "033",
+     "bank": 2,
+     "number": 10,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "034",
+     "bank": 3,
+     "number": 0,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "035",
+     "bank": 3,
+     "number": 1,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "036",
+     "bank": 3,
+     "number": 2,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "037",
+     "bank": 3,
+     "number": 3,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "038",
+     "bank": 3,
+     "number": 4,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "039",
+     "bank": 3,
+     "number": 5,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "040",
+     "bank": 3,
+     "number": 6,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "041",
+     "bank": 3,
+     "number": 7,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "042",
+     "bank": 3,
+     "number": 8,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "043",
+     "bank": 3,
+     "number": 9,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "044",
+     "bank": 3,
+     "number": 10,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "045",
+     "bank": 4,
+     "number": 0,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "046",
+     "bank": 4,
+     "number": 1,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "047",
+     "bank": 4,
+     "number": 2,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "048",
+     "bank": 4,
+     "number": 3,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "049",
+     "bank": 4,
+     "number": 4,
+     "min": 0,
+     "max": 120
+    },
+    {
+     "name": "050",
+     "bank": 4,
+     "number": 5,
+     "min": 0,
+     "max": 120
+    }
+   ]
+  },
+  {
+   "file": "cymbal_01.sf2",
+   "name": "10 Percusion/Platillos - Cymbal 01.sf2",
+   "sha": "f4d824234aca3d0a7984a19e822a118b5c13c28d029239831d07267e28777837",
+   "size": 8355090,
+   "presets": [
+    {
+     "name": "cymbal 01 perc",
+     "bank": 128,
+     "number": 0,
+     "min": 36,
+     "max": 85
+    },
+    {
+     "name": "cymbal 01",
+     "bank": 0,
+     "number": 0,
+     "min": 36,
+     "max": 85
+    }
+   ]
+  },
+  {
+   "file": "pYREX.sf2",
+   "name": "11 Multibancos/E-mu - Pyrex.sf2",
+   "sha": "f97a88ff5de9895a5da88874adc8fe7d41547643a55bfce51bd61bb24c7d0e16",
+   "size": 8467494,
+   "presets": [
+    {
+     "name": "Kit 10",
+     "bank": 128,
+     "number": 9,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 9",
+     "bank": 128,
+     "number": 8,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 8",
+     "bank": 128,
+     "number": 7,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 7",
+     "bank": 128,
+     "number": 6,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 6",
+     "bank": 128,
+     "number": 5,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 5",
+     "bank": 128,
+     "number": 4,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 4",
+     "bank": 128,
+     "number": 3,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 3",
+     "bank": 128,
+     "number": 2,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 2",
+     "bank": 128,
+     "number": 1,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kit 1",
+     "bank": 128,
+     "number": 0,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "SE Sub 1",
+     "bank": 0,
+     "number": 1,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "SE Sub 2",
+     "bank": 0,
+     "number": 2,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 3",
+     "bank": 0,
+     "number": 3,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 4",
+     "bank": 0,
+     "number": 4,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 5",
+     "bank": 0,
+     "number": 5,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 6",
+     "bank": 0,
+     "number": 6,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 7",
+     "bank": 0,
+     "number": 7,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 8",
+     "bank": 0,
+     "number": 8,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 9",
+     "bank": 0,
+     "number": 9,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 10",
+     "bank": 0,
+     "number": 10,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "SE Sub 11",
+     "bank": 0,
+     "number": 11,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Subtle Bass",
+     "bank": 0,
+     "number": 12,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Bass Slap 1",
+     "bank": 0,
+     "number": 13,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Bass Slap 2",
+     "bank": 0,
+     "number": 14,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "FingerBass1",
+     "bank": 0,
+     "number": 15,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FingerBass2",
+     "bank": 0,
+     "number": 16,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "EP Bass 1",
+     "bank": 0,
+     "number": 17,
+     "min": 21,
+     "max": 60
+    },
+    {
+     "name": "EP Bass 2a",
+     "bank": 0,
+     "number": 18,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "EP Bass 2b",
+     "bank": 0,
+     "number": 19,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "UprightBass",
+     "bank": 0,
+     "number": 20,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Fretless 1",
+     "bank": 0,
+     "number": 21,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Fretless 2",
+     "bank": 0,
+     "number": 22,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Fretless 3",
+     "bank": 0,
+     "number": 23,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Fretless 4",
+     "bank": 0,
+     "number": 24,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Street Bass",
+     "bank": 0,
+     "number": 25,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "TBazz",
+     "bank": 0,
+     "number": 26,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Dope Bass 1",
+     "bank": 0,
+     "number": 27,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Dope Bass 2",
+     "bank": 0,
+     "number": 28,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "DopeBassHit",
+     "bank": 0,
+     "number": 29,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Slider Bass",
+     "bank": 0,
+     "number": 30,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Saw Bass",
+     "bank": 0,
+     "number": 31,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Mini Saw",
+     "bank": 0,
+     "number": 32,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Ultimate 2a",
+     "bank": 0,
+     "number": 33,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Ultimate 2b",
+     "bank": 0,
+     "number": 34,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "BigSaw Bass",
+     "bank": 0,
+     "number": 35,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Big Mini 1",
+     "bank": 0,
+     "number": 36,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Big Mini 2",
+     "bank": 0,
+     "number": 37,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Mini",
+     "bank": 0,
+     "number": 38,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Filter Bass",
+     "bank": 0,
+     "number": 39,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Fat SynBass",
+     "bank": 0,
+     "number": 40,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Planet Bass",
+     "bank": 0,
+     "number": 41,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Syn Tone",
+     "bank": 0,
+     "number": 42,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "BassBalls1",
+     "bank": 0,
+     "number": 43,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "BassBalls2",
+     "bank": 0,
+     "number": 44,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Bas Boy Syn",
+     "bank": 0,
+     "number": 45,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "All Purpose",
+     "bank": 0,
+     "number": 46,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Standard  Bass",
+     "bank": 0,
+     "number": 47,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Buzz Bass",
+     "bank": 0,
+     "number": 48,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Home Bass",
+     "bank": 0,
+     "number": 49,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Gtr Mutes",
+     "bank": 0,
+     "number": 50,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Sine Wave",
+     "bank": 0,
+     "number": 51,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Saw Wave",
+     "bank": 0,
+     "number": 52,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Synth Axe",
+     "bank": 0,
+     "number": 53,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Synth Axe 2",
+     "bank": 0,
+     "number": 54,
+     "min": 21,
+     "max": 60
+    },
+    {
+     "name": "Zippy Lead",
+     "bank": 0,
+     "number": 55,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Mini OD2",
+     "bank": 0,
+     "number": 56,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Bell Synth",
+     "bank": 0,
+     "number": 57,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "BuzzSynth 1",
+     "bank": 0,
+     "number": 58,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "BuzzSynth 2",
+     "bank": 0,
+     "number": 59,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Dance Lead",
+     "bank": 0,
+     "number": 60,
+     "min": 21,
+     "max": 60
+    },
+    {
+     "name": "Worm Lead 1",
+     "bank": 0,
+     "number": 61,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Worm Lead 2",
+     "bank": 0,
+     "number": 62,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Worm Lead 3",
+     "bank": 0,
+     "number": 63,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Worm Lead 4",
+     "bank": 0,
+     "number": 64,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Worm Lead 5",
+     "bank": 0,
+     "number": 65,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Worm Lead 6",
+     "bank": 0,
+     "number": 66,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "ElectriWorm",
+     "bank": 0,
+     "number": 67,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Electron",
+     "bank": 0,
+     "number": 68,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Tone Organ",
+     "bank": 0,
+     "number": 69,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Disco Organ",
+     "bank": 0,
+     "number": 70,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "DX Organ",
+     "bank": 0,
+     "number": 71,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "JX Organ",
+     "bank": 0,
+     "number": 72,
+     "min": 21,
+     "max": 72
+    },
+    {
+     "name": "Oddd Organ",
+     "bank": 0,
+     "number": 73,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Clavinet",
+     "bank": 0,
+     "number": 74,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Classic EP",
+     "bank": 0,
+     "number": 75,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FM EP 1a",
+     "bank": 0,
+     "number": 76,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FM EP 1b",
+     "bank": 0,
+     "number": 77,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tine EP",
+     "bank": 0,
+     "number": 78,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Pretty EP",
+     "bank": 0,
+     "number": 79,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "EP Fog",
+     "bank": 0,
+     "number": 80,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "EP Roll1 C",
+     "bank": 0,
+     "number": 81,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "EP Roll2 F6",
+     "bank": 0,
+     "number": 82,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "EP Roll3Bbm",
+     "bank": 0,
+     "number": 83,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Mute Tpt",
+     "bank": 0,
+     "number": 84,
+     "min": 21,
+     "max": 77
+    },
+    {
+     "name": "Tpt FX 1",
+     "bank": 0,
+     "number": 85,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tpt FX 2",
+     "bank": 0,
+     "number": 86,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Bari Wave",
+     "bank": 0,
+     "number": 87,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "P5 Brass",
+     "bank": 0,
+     "number": 88,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Spacy Tpt",
+     "bank": 0,
+     "number": 89,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Sax Riff Eb",
+     "bank": 0,
+     "number": 90,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Wack Tpt",
+     "bank": 0,
+     "number": 91,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Synth Flute",
+     "bank": 0,
+     "number": 92,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Boink",
+     "bank": 0,
+     "number": 93,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Brasss Bb",
+     "bank": 0,
+     "number": 94,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Harmonica",
+     "bank": 0,
+     "number": 95,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Gtr Wah Bm",
+     "bank": 0,
+     "number": 96,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Alt Gtr Wah",
+     "bank": 0,
+     "number": 97,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "DisTar Pad",
+     "bank": 0,
+     "number": 98,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "SynthHiStrg",
+     "bank": 0,
+     "number": 99,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "SynthEnsble",
+     "bank": 0,
+     "number": 100,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Synth Vox",
+     "bank": 0,
+     "number": 101,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Soft Syn",
+     "bank": 0,
+     "number": 102,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "MoodStrings",
+     "bank": 0,
+     "number": 103,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Xylo Pad",
+     "bank": 0,
+     "number": 104,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Big Planet",
+     "bank": 0,
+     "number": 105,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dreamyy  C",
+     "bank": 0,
+     "number": 106,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Phat Pad",
+     "bank": 0,
+     "number": 107,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Under Pad Fm",
+     "bank": 0,
+     "number": 108,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Science",
+     "bank": 0,
+     "number": 109,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "MusiCrowd",
+     "bank": 0,
+     "number": 110,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Crowd 2",
+     "bank": 0,
+     "number": 111,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Crowd 2 NTP",
+     "bank": 0,
+     "number": 112,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dirt",
+     "bank": 0,
+     "number": 113,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dirt NTP",
+     "bank": 0,
+     "number": 114,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dirt 2",
+     "bank": 0,
+     "number": 115,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dirt 2 NTP",
+     "bank": 0,
+     "number": 116,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dirt 3",
+     "bank": 0,
+     "number": 117,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dirt 3 NTP",
+     "bank": 0,
+     "number": 118,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Oow",
+     "bank": 0,
+     "number": 119,
+     "min": 21,
+     "max": 84
+    },
+    {
+     "name": "Soul Oohs",
+     "bank": 0,
+     "number": 120,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hits",
+     "bank": 0,
+     "number": 121,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hits",
+     "bank": 0,
+     "number": 122,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Riffs",
+     "bank": 0,
+     "number": 123,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bass Hits 1",
+     "bank": 0,
+     "number": 124,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bass Hits 2",
+     "bank": 0,
+     "number": 125,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hits",
+     "bank": 0,
+     "number": 126,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hits",
+     "bank": 0,
+     "number": 127,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratches",
+     "bank": 1,
+     "number": 1,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Kicks",
+     "bank": 1,
+     "number": 2,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Snares",
+     "bank": 1,
+     "number": 3,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Toms",
+     "bank": 1,
+     "number": 4,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Timbales",
+     "bank": 1,
+     "number": 5,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "CongasBngos",
+     "bank": 1,
+     "number": 6,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Hats",
+     "bank": 1,
+     "number": 7,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Cymbals",
+     "bank": 1,
+     "number": 8,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Shakers",
+     "bank": 1,
+     "number": 9,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bells",
+     "bank": 1,
+     "number": 10,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Blocks",
+     "bank": 1,
+     "number": 11,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tams",
+     "bank": 1,
+     "number": 12,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Claps",
+     "bank": 1,
+     "number": 13,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Snaps",
+     "bank": 1,
+     "number": 14,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Misc Perc",
+     "bank": 1,
+     "number": 15,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tpt FX 1",
+     "bank": 1,
+     "number": 16,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Tpt FX 2",
+     "bank": 1,
+     "number": 17,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Tpt FX 3",
+     "bank": 1,
+     "number": 18,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Tpt FX 4",
+     "bank": 1,
+     "number": 19,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Tpt FX 5",
+     "bank": 1,
+     "number": 20,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Sax FX 1",
+     "bank": 1,
+     "number": 21,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Sax FX 2",
+     "bank": 1,
+     "number": 22,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 1 Bbm",
+     "bank": 1,
+     "number": 23,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 2",
+     "bank": 1,
+     "number": 24,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 3",
+     "bank": 1,
+     "number": 25,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 4",
+     "bank": 1,
+     "number": 26,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 5",
+     "bank": 1,
+     "number": 27,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 6",
+     "bank": 1,
+     "number": 28,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 7",
+     "bank": 1,
+     "number": 29,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 8",
+     "bank": 1,
+     "number": 30,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 9",
+     "bank": 1,
+     "number": 31,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 10",
+     "bank": 1,
+     "number": 32,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 11",
+     "bank": 1,
+     "number": 33,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 12",
+     "bank": 1,
+     "number": 34,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit 13",
+     "bank": 1,
+     "number": 35,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit14",
+     "bank": 1,
+     "number": 36,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit15",
+     "bank": 1,
+     "number": 37,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit16",
+     "bank": 1,
+     "number": 38,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit17",
+     "bank": 1,
+     "number": 39,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Brass Hit18",
+     "bank": 1,
+     "number": 40,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 1",
+     "bank": 1,
+     "number": 41,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 2",
+     "bank": 1,
+     "number": 42,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 3",
+     "bank": 1,
+     "number": 43,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 4",
+     "bank": 1,
+     "number": 44,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 5",
+     "bank": 1,
+     "number": 45,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 6",
+     "bank": 1,
+     "number": 46,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 7",
+     "bank": 1,
+     "number": 47,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 8",
+     "bank": 1,
+     "number": 48,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit 9",
+     "bank": 1,
+     "number": 49,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Dance Hit10",
+     "bank": 1,
+     "number": 50,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 1",
+     "bank": 1,
+     "number": 51,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 2",
+     "bank": 1,
+     "number": 52,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 3",
+     "bank": 1,
+     "number": 53,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 4",
+     "bank": 1,
+     "number": 54,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 5",
+     "bank": 1,
+     "number": 55,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 6",
+     "bank": 1,
+     "number": 56,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "FX Hit 7",
+     "bank": 1,
+     "number": 57,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 1",
+     "bank": 1,
+     "number": 58,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 2",
+     "bank": 1,
+     "number": 59,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 3",
+     "bank": 1,
+     "number": 60,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 4",
+     "bank": 1,
+     "number": 61,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 5",
+     "bank": 1,
+     "number": 62,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 6",
+     "bank": 1,
+     "number": 63,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 7",
+     "bank": 1,
+     "number": 64,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 8",
+     "bank": 1,
+     "number": 65,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 9",
+     "bank": 1,
+     "number": 66,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 10",
+     "bank": 1,
+     "number": 67,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 11",
+     "bank": 1,
+     "number": 68,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 12",
+     "bank": 1,
+     "number": 69,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 13",
+     "bank": 1,
+     "number": 70,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 14",
+     "bank": 1,
+     "number": 71,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 15",
+     "bank": 1,
+     "number": 72,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 16",
+     "bank": 1,
+     "number": 73,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 17",
+     "bank": 1,
+     "number": 74,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 18",
+     "bank": 1,
+     "number": 75,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 19",
+     "bank": 1,
+     "number": 76,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 20",
+     "bank": 1,
+     "number": 77,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 21",
+     "bank": 1,
+     "number": 78,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 22",
+     "bank": 1,
+     "number": 79,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 23",
+     "bank": 1,
+     "number": 80,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 24",
+     "bank": 1,
+     "number": 81,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 25",
+     "bank": 1,
+     "number": 82,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 26",
+     "bank": 1,
+     "number": 83,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 27",
+     "bank": 1,
+     "number": 84,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 28",
+     "bank": 1,
+     "number": 85,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 29",
+     "bank": 1,
+     "number": 86,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Gtr Hit 30",
+     "bank": 1,
+     "number": 87,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Bass Hit 1",
+     "bank": 1,
+     "number": 88,
+     "min": 21,
+     "max": 96
+    },
+    {
+     "name": "Bass Hit 2",
+     "bank": 1,
+     "number": 89,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bass Hit 3",
+     "bank": 1,
+     "number": 90,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bass Hit 4",
+     "bank": 1,
+     "number": 91,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Bass Hit 5",
+     "bank": 1,
+     "number": 92,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hit 1",
+     "bank": 1,
+     "number": 93,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hit 2",
+     "bank": 1,
+     "number": 94,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hit 3",
+     "bank": 1,
+     "number": 95,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hit 4",
+     "bank": 1,
+     "number": 96,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hit 5",
+     "bank": 1,
+     "number": 97,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Vox Hit 6",
+     "bank": 1,
+     "number": 98,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 1",
+     "bank": 1,
+     "number": 99,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 2",
+     "bank": 1,
+     "number": 100,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 3",
+     "bank": 1,
+     "number": 101,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 4",
+     "bank": 1,
+     "number": 102,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 5",
+     "bank": 1,
+     "number": 103,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 6",
+     "bank": 1,
+     "number": 104,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 7",
+     "bank": 1,
+     "number": 105,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 8",
+     "bank": 1,
+     "number": 106,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 9",
+     "bank": 1,
+     "number": 107,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 10",
+     "bank": 1,
+     "number": 108,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 11",
+     "bank": 1,
+     "number": 109,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 12",
+     "bank": 1,
+     "number": 110,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 13",
+     "bank": 1,
+     "number": 111,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 14",
+     "bank": 1,
+     "number": 112,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 15",
+     "bank": 1,
+     "number": 113,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 16",
+     "bank": 1,
+     "number": 114,
+     "min": 21,
+     "max": 108
+    },
+    {
+     "name": "Scratch 17",
+     "bank": 1,
+     "number": 115,
+     "min": 21,
+     "max": 108
+    }
+   ]
+  },
+  {
+   "file": "Waka Packs (1).SF2",
+   "name": "11 Multibancos/General MIDI - Waka 01.sf2",
+   "sha": "c894573f060e7de5e924cde64b4e49fd3bdd60209336cdd26d55a48970bf4919",
+   "size": 4174814,
+   "presets": [
+    {
+     "name": "Piano 1",
+     "bank": 0,
+     "number": 0,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Piano 2",
+     "bank": 0,
+     "number": 1,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Piano 3",
+     "bank": 0,
+     "number": 2,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Honky Tonk",
+     "bank": 0,
+     "number": 3,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "E.Piano 1",
+     "bank": 0,
+     "number": 4,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "E.Piano 2",
+     "bank": 0,
+     "number": 5,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harpsichord",
+     "bank": 0,
+     "number": 6,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clavinet",
+     "bank": 0,
+     "number": 7,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Celesta",
+     "bank": 0,
+     "number": 8,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Glockenspiel",
+     "bank": 0,
+     "number": 9,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Music Box",
+     "bank": 0,
+     "number": 10,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Vibraphone",
+     "bank": 0,
+     "number": 11,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Marimba",
+     "bank": 0,
+     "number": 12,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Xylophone",
+     "bank": 0,
+     "number": 13,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tubular Bells",
+     "bank": 0,
+     "number": 14,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Dulcimer",
+     "bank": 0,
+     "number": 15,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Organ 1",
+     "bank": 0,
+     "number": 16,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Organ 2",
+     "bank": 0,
+     "number": 17,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Organ 3",
+     "bank": 0,
+     "number": 18,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Church Organ",
+     "bank": 0,
+     "number": 19,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Reed Organ",
+     "bank": 0,
+     "number": 20,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Accordion",
+     "bank": 0,
+     "number": 21,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harmonica",
+     "bank": 0,
+     "number": 22,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bandoneon",
+     "bank": 0,
+     "number": 23,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Nylon Guitar",
+     "bank": 0,
+     "number": 24,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Steel Guitar",
+     "bank": 0,
+     "number": 25,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Jazz Guitar",
+     "bank": 0,
+     "number": 26,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clean Guitar",
+     "bank": 0,
+     "number": 27,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Guitar Mutes",
+     "bank": 0,
+     "number": 28,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Overdrive Guitar",
+     "bank": 0,
+     "number": 29,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "DistortionGuitar",
+     "bank": 0,
+     "number": 30,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Guitar Harmonics",
+     "bank": 0,
+     "number": 31,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Acoustic Bass",
+     "bank": 0,
+     "number": 32,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fingered Bass",
+     "bank": 0,
+     "number": 33,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Picked Bass",
+     "bank": 0,
+     "number": 34,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fretless Bass",
+     "bank": 0,
+     "number": 35,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slap Bass 1",
+     "bank": 0,
+     "number": 36,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slap Bass 2",
+     "bank": 0,
+     "number": 37,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 1",
+     "bank": 0,
+     "number": 38,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 2",
+     "bank": 0,
+     "number": 39,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Violin",
+     "bank": 0,
+     "number": 40,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Viola",
+     "bank": 0,
+     "number": 41,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Cello",
+     "bank": 0,
+     "number": 42,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Contrabass",
+     "bank": 0,
+     "number": 43,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tremolo Strings",
+     "bank": 0,
+     "number": 44,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pizzicato",
+     "bank": 0,
+     "number": 45,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harp",
+     "bank": 0,
+     "number": 46,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Timpani",
+     "bank": 0,
+     "number": 47,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Strings",
+     "bank": 0,
+     "number": 48,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slow Strings",
+     "bank": 0,
+     "number": 49,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Strings 1",
+     "bank": 0,
+     "number": 50,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Strings 2",
+     "bank": 0,
+     "number": 51,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Choir Aahs",
+     "bank": 0,
+     "number": 52,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Voice Oohs",
+     "bank": 0,
+     "number": 53,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Vox",
+     "bank": 0,
+     "number": 54,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Orchestra Hit",
+     "bank": 0,
+     "number": 55,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trumpet",
+     "bank": 0,
+     "number": 56,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trombone",
+     "bank": 0,
+     "number": 57,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tuba",
+     "bank": 0,
+     "number": 58,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Mute Trumpet",
+     "bank": 0,
+     "number": 59,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "French Horns",
+     "bank": 0,
+     "number": 60,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Brass",
+     "bank": 0,
+     "number": 61,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 1",
+     "bank": 0,
+     "number": 62,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 2",
+     "bank": 0,
+     "number": 63,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Soprano Sax",
+     "bank": 0,
+     "number": 64,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Alto Sax",
+     "bank": 0,
+     "number": 65,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tenor Sax",
+     "bank": 0,
+     "number": 66,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Baritone Sax",
+     "bank": 0,
+     "number": 67,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Oboe",
+     "bank": 0,
+     "number": 68,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "English Horn",
+     "bank": 0,
+     "number": 69,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bassoon",
+     "bank": 0,
+     "number": 70,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clarinet",
+     "bank": 0,
+     "number": 71,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Piccolo",
+     "bank": 0,
+     "number": 72,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Flute",
+     "bank": 0,
+     "number": 73,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Recorder",
+     "bank": 0,
+     "number": 74,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pan Flute",
+     "bank": 0,
+     "number": 75,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bottle Chiff",
+     "bank": 0,
+     "number": 76,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Shakuhachi",
+     "bank": 0,
+     "number": 77,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Whistle",
+     "bank": 0,
+     "number": 78,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Ocarina",
+     "bank": 0,
+     "number": 79,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Square Wave",
+     "bank": 0,
+     "number": 80,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Saw Wave",
+     "bank": 0,
+     "number": 81,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Calliope",
+     "bank": 0,
+     "number": 82,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Chiffer Lead",
+     "bank": 0,
+     "number": 83,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Charang",
+     "bank": 0,
+     "number": 84,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Solo Vox",
+     "bank": 0,
+     "number": 85,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "5th Saw Wave",
+     "bank": 0,
+     "number": 86,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bass & Lead",
+     "bank": 0,
+     "number": 87,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fantasia",
+     "bank": 0,
+     "number": 88,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Warm Pad",
+     "bank": 0,
+     "number": 89,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Poly Synth",
+     "bank": 0,
+     "number": 90,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Space Voice",
+     "bank": 0,
+     "number": 91,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bowed Glass",
+     "bank": 0,
+     "number": 92,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Metal Pad",
+     "bank": 0,
+     "number": 93,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Halo Pad",
+     "bank": 0,
+     "number": 94,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sweep Pad",
+     "bank": 0,
+     "number": 95,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Ice Rain",
+     "bank": 0,
+     "number": 96,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Soundtrack",
+     "bank": 0,
+     "number": 97,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Crystal",
+     "bank": 0,
+     "number": 98,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Atmosphere",
+     "bank": 0,
+     "number": 99,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Brightness",
+     "bank": 0,
+     "number": 100,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Goblin",
+     "bank": 0,
+     "number": 101,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Echo Drops",
+     "bank": 0,
+     "number": 102,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Star Theme",
+     "bank": 0,
+     "number": 103,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sitar",
+     "bank": 0,
+     "number": 104,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Banjo",
+     "bank": 0,
+     "number": 105,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Shamisen",
+     "bank": 0,
+     "number": 106,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Koto",
+     "bank": 0,
+     "number": 107,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Kalimba",
+     "bank": 0,
+     "number": 108,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bagpipe",
+     "bank": 0,
+     "number": 109,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fiddle",
+     "bank": 0,
+     "number": 110,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Shenai",
+     "bank": 0,
+     "number": 111,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tinker Bell",
+     "bank": 0,
+     "number": 112,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Agogo",
+     "bank": 0,
+     "number": 113,
+     "min": 0,
+     "max": 89
+    },
+    {
+     "name": "Steel Drum",
+     "bank": 0,
+     "number": 114,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Wood Block",
+     "bank": 0,
+     "number": 115,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Taiko Drum",
+     "bank": 0,
+     "number": 116,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Melodic Tom",
+     "bank": 0,
+     "number": 117,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Drum",
+     "bank": 0,
+     "number": 118,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Reverse Cymbal",
+     "bank": 0,
+     "number": 119,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fret Noise",
+     "bank": 0,
+     "number": 120,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Breath Noise",
+     "bank": 0,
+     "number": 121,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Seashore",
+     "bank": 0,
+     "number": 122,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bird",
+     "bank": 0,
+     "number": 123,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Telephone",
+     "bank": 0,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Helicopter",
+     "bank": 0,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Applause",
+     "bank": 0,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Gun Shot",
+     "bank": 0,
+     "number": 127,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Standard",
+     "bank": 128,
+     "number": 0,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "Room",
+     "bank": 128,
+     "number": 8,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "Power",
+     "bank": 128,
+     "number": 16,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "Electronic",
+     "bank": 128,
+     "number": 24,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "TR 808",
+     "bank": 128,
+     "number": 25,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "Jazz",
+     "bank": 128,
+     "number": 32,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "Brush",
+     "bank": 128,
+     "number": 40,
+     "min": 27,
+     "max": 87
+    },
+    {
+     "name": "Orchestra",
+     "bank": 128,
+     "number": 48,
+     "min": 27,
+     "max": 88
+    },
+    {
+     "name": "SFX",
+     "bank": 128,
+     "number": 56,
+     "min": 39,
+     "max": 84
+    },
+    {
+     "name": "CM-64/32 Set",
+     "bank": 128,
+     "number": 127,
+     "min": 35,
+     "max": 108
+    },
+    {
+     "name": "Gtr. Cut Noise",
+     "bank": 1,
+     "number": 120,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "String Slap",
+     "bank": 2,
+     "number": 120,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fl. Key Click",
+     "bank": 1,
+     "number": 121,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Rain",
+     "bank": 1,
+     "number": 122,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Thunder",
+     "bank": 2,
+     "number": 122,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Wind",
+     "bank": 3,
+     "number": 122,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Stream",
+     "bank": 4,
+     "number": 122,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bubble",
+     "bank": 5,
+     "number": 122,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Dog",
+     "bank": 1,
+     "number": 123,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Horse Gallop",
+     "bank": 2,
+     "number": 123,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bird  2",
+     "bank": 3,
+     "number": 123,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Telephone 2",
+     "bank": 1,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Door Creaking",
+     "bank": 2,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Door Slam",
+     "bank": 3,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Scratch",
+     "bank": 4,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Wind Chimes",
+     "bank": 5,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Car-Engine",
+     "bank": 1,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Car-Stop",
+     "bank": 2,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Car-Pass",
+     "bank": 3,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Car-Crash",
+     "bank": 4,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Siren",
+     "bank": 5,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Train",
+     "bank": 6,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Jet Plane",
+     "bank": 7,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Starship",
+     "bank": 8,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Burst Noise",
+     "bank": 9,
+     "number": 125,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Laughing",
+     "bank": 1,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Screaming",
+     "bank": 2,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Punch",
+     "bank": 3,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Heart Beat",
+     "bank": 4,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Footsteps",
+     "bank": 5,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Machine Gun",
+     "bank": 1,
+     "number": 127,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Lazergun",
+     "bank": 2,
+     "number": 127,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Explosion",
+     "bank": 3,
+     "number": 127,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Detuned EP 1",
+     "bank": 8,
+     "number": 4,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Detuned EP 2",
+     "bank": 8,
+     "number": 5,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Coupled Harpsichord",
+     "bank": 8,
+     "number": 6,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Church Bell",
+     "bank": 8,
+     "number": 14,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Detuned Organ 1",
+     "bank": 8,
+     "number": 16,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Detuned Organ 2",
+     "bank": 8,
+     "number": 17,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Church Organ 2",
+     "bank": 8,
+     "number": 19,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Italian Accordion",
+     "bank": 8,
+     "number": 21,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Ukulele",
+     "bank": 8,
+     "number": 24,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "12 String Guitar",
+     "bank": 8,
+     "number": 25,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Mandolin",
+     "bank": 16,
+     "number": 25,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Hawaiian Guitar",
+     "bank": 8,
+     "number": 26,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Chorused guitar",
+     "bank": 8,
+     "number": 27,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Funk Guitar",
+     "bank": 8,
+     "number": 28,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Feedback Guitar",
+     "bank": 8,
+     "number": 30,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Guitar Feedback",
+     "bank": 8,
+     "number": 31,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 3",
+     "bank": 8,
+     "number": 38,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 4",
+     "bank": 8,
+     "number": 39,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slow Violin",
+     "bank": 8,
+     "number": 40,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Orchestral Pad",
+     "bank": 8,
+     "number": 48,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Strings 3",
+     "bank": 8,
+     "number": 50,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Brass 2",
+     "bank": 8,
+     "number": 61,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 3",
+     "bank": 8,
+     "number": 62,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 4",
+     "bank": 8,
+     "number": 63,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sine Wave",
+     "bank": 8,
+     "number": 80,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Taisho Koto",
+     "bank": 8,
+     "number": 107,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Castanets",
+     "bank": 8,
+     "number": 115,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Concert Bass Drum",
+     "bank": 8,
+     "number": 116,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Melo Tom 2",
+     "bank": 8,
+     "number": 117,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "808 Tom",
+     "bank": 8,
+     "number": 118,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Acou Piano 1",
+     "bank": 127,
+     "number": 0,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Acou Piano 2",
+     "bank": 127,
+     "number": 1,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Acou Piano 3",
+     "bank": 127,
+     "number": 2,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Piano 1",
+     "bank": 127,
+     "number": 3,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Piano 2",
+     "bank": 127,
+     "number": 4,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Piano 3",
+     "bank": 127,
+     "number": 5,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Piano 4",
+     "bank": 127,
+     "number": 6,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Honkytonk",
+     "bank": 127,
+     "number": 7,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Organ 1",
+     "bank": 127,
+     "number": 8,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Organ 2",
+     "bank": 127,
+     "number": 9,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Organ 3",
+     "bank": 127,
+     "number": 10,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Organ 4",
+     "bank": 127,
+     "number": 11,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pipe Organ 1",
+     "bank": 127,
+     "number": 12,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pipe Organ 2",
+     "bank": 127,
+     "number": 13,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pipe Organ 3",
+     "bank": 127,
+     "number": 14,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Accordion MT",
+     "bank": 127,
+     "number": 15,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harpsichord 1",
+     "bank": 127,
+     "number": 16,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harpsichord 2",
+     "bank": 127,
+     "number": 17,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harpsichord 3",
+     "bank": 127,
+     "number": 18,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clavinet 1",
+     "bank": 127,
+     "number": 19,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clavinet 2",
+     "bank": 127,
+     "number": 20,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clavinet 3",
+     "bank": 127,
+     "number": 21,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Celesta 1",
+     "bank": 127,
+     "number": 22,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Celesta 2",
+     "bank": 127,
+     "number": 23,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 1 MT",
+     "bank": 127,
+     "number": 24,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 2 MT",
+     "bank": 127,
+     "number": 25,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 3 MT",
+     "bank": 127,
+     "number": 26,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Brass 4 MT",
+     "bank": 127,
+     "number": 27,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 1 MT",
+     "bank": 127,
+     "number": 28,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 2 MT",
+     "bank": 127,
+     "number": 29,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 3 MT",
+     "bank": 127,
+     "number": 30,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Synth Bass 4 MT",
+     "bank": 127,
+     "number": 31,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fantasy",
+     "bank": 127,
+     "number": 32,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harmo Pan",
+     "bank": 127,
+     "number": 33,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Chorale",
+     "bank": 127,
+     "number": 34,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Glasses",
+     "bank": 127,
+     "number": 35,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Soundtrack MT",
+     "bank": 127,
+     "number": 36,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Atmosphere MT",
+     "bank": 127,
+     "number": 37,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Warm Bell",
+     "bank": 127,
+     "number": 38,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Funny Vox",
+     "bank": 127,
+     "number": 39,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Echo Bell",
+     "bank": 127,
+     "number": 40,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Ice Rain MT",
+     "bank": 127,
+     "number": 41,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Oboe 2001",
+     "bank": 127,
+     "number": 42,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Echo Pan",
+     "bank": 127,
+     "number": 43,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Doctor Solo",
+     "bank": 127,
+     "number": 44,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "School Daze",
+     "bank": 127,
+     "number": 45,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bell Singer",
+     "bank": 127,
+     "number": 46,
+     "min": 0,
+     "max": 103
+    },
+    {
+     "name": "Square Wave MT",
+     "bank": 127,
+     "number": 47,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "String Section 1",
+     "bank": 127,
+     "number": 48,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "String Section 2",
+     "bank": 127,
+     "number": 49,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "String Section 3",
+     "bank": 127,
+     "number": 50,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pizzicato MT",
+     "bank": 127,
+     "number": 51,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Violin 1",
+     "bank": 127,
+     "number": 52,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Violin 2",
+     "bank": 127,
+     "number": 53,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Cello 1",
+     "bank": 127,
+     "number": 54,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Cello 2",
+     "bank": 127,
+     "number": 55,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Contrabass MT",
+     "bank": 127,
+     "number": 56,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harp 1",
+     "bank": 127,
+     "number": 57,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harp 2",
+     "bank": 127,
+     "number": 58,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Guitar 1",
+     "bank": 127,
+     "number": 59,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Guitar 2",
+     "bank": 127,
+     "number": 60,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Guitar 1",
+     "bank": 127,
+     "number": 61,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Guitar 2",
+     "bank": 127,
+     "number": 62,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sitar MT",
+     "bank": 127,
+     "number": 63,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Acou Bass 1",
+     "bank": 127,
+     "number": 64,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Acou Bass 2",
+     "bank": 127,
+     "number": 65,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Bass 1",
+     "bank": 127,
+     "number": 66,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Bass 2",
+     "bank": 127,
+     "number": 67,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slap Bass 1 MT",
+     "bank": 127,
+     "number": 68,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Slap Bass 2 MT",
+     "bank": 127,
+     "number": 69,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fretless 1",
+     "bank": 127,
+     "number": 70,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Fretless 2",
+     "bank": 127,
+     "number": 71,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Flute 1",
+     "bank": 127,
+     "number": 72,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Flute 2",
+     "bank": 127,
+     "number": 73,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Piccolo 1",
+     "bank": 127,
+     "number": 74,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Piccolo 2",
+     "bank": 127,
+     "number": 75,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Recorder MT",
+     "bank": 127,
+     "number": 76,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Pan Pipes",
+     "bank": 127,
+     "number": 77,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sax 1",
+     "bank": 127,
+     "number": 78,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sax 2",
+     "bank": 127,
+     "number": 79,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sax 3",
+     "bank": 127,
+     "number": 80,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sax 4",
+     "bank": 127,
+     "number": 81,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clarinet 1",
+     "bank": 127,
+     "number": 82,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Clarinet 2",
+     "bank": 127,
+     "number": 83,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Oboe MT",
+     "bank": 127,
+     "number": 84,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "English Horn MT",
+     "bank": 127,
+     "number": 85,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bassoon MT",
+     "bank": 127,
+     "number": 86,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Harmonica MT",
+     "bank": 127,
+     "number": 87,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trumpet 1",
+     "bank": 127,
+     "number": 88,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trumpet 2",
+     "bank": 127,
+     "number": 89,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trombone 1",
+     "bank": 127,
+     "number": 90,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Trombone 2",
+     "bank": 127,
+     "number": 91,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "French Horn 1",
+     "bank": 127,
+     "number": 92,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "French Horn 2",
+     "bank": 127,
+     "number": 93,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tuba MT",
+     "bank": 127,
+     "number": 94,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Brass Section 1",
+     "bank": 127,
+     "number": 95,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Brass Section 2",
+     "bank": 127,
+     "number": 96,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Vibes 1",
+     "bank": 127,
+     "number": 97,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Vibes 2",
+     "bank": 127,
+     "number": 98,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Syn Mallet",
+     "bank": 127,
+     "number": 99,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Windbell",
+     "bank": 127,
+     "number": 100,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Glock",
+     "bank": 127,
+     "number": 101,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Tube Bell",
+     "bank": 127,
+     "number": 102,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Xylophone MT",
+     "bank": 127,
+     "number": 103,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Marimba MT",
+     "bank": 127,
+     "number": 104,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Koto MT",
+     "bank": 127,
+     "number": 105,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Sho",
+     "bank": 127,
+     "number": 106,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Shakuhachi MT",
+     "bank": 127,
+     "number": 107,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Whistle 1",
+     "bank": 127,
+     "number": 108,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Whistle 2",
+     "bank": 127,
+     "number": 109,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bottleblow",
+     "bank": 127,
+     "number": 110,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Breathpipe",
+     "bank": 127,
+     "number": 111,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Timpani MT",
+     "bank": 127,
+     "number": 112,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Melodic Tom MT",
+     "bank": 127,
+     "number": 113,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Deep Snare",
+     "bank": 127,
+     "number": 114,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Elec Perc 1",
+     "bank": 127,
+     "number": 115,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Elec Perc 2",
+     "bank": 127,
+     "number": 116,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Taiko MT",
+     "bank": 127,
+     "number": 117,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Taiko Rim",
+     "bank": 127,
+     "number": 118,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Cymbal",
+     "bank": 127,
+     "number": 119,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Castanets MT",
+     "bank": 127,
+     "number": 120,
+     "min": 0,
+     "max": 127
+    },
+    {
+     "name": "Triangle",
+     "bank": 127,
+     "number": 121,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Orchestral Hit MT",
+     "bank": 127,
+     "number": 122,
+     "min": 0,
+     "max": 89
+    },
+    {
+     "name": "Telephone MT",
+     "bank": 127,
+     "number": 123,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Bird Tweet",
+     "bank": 127,
+     "number": 124,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Big Notes Pad",
+     "bank": 127,
+     "number": 125,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Water Bell",
+     "bank": 127,
+     "number": 126,
+     "min": 0,
+     "max": 108
+    },
+    {
+     "name": "Jungle Tune",
+     "bank": 127,
+     "number": 127,
+     "min": 0,
+     "max": 108
+    }
+   ]
+  }
+ ],
+ "duplicates": [
+  {
+   "file": "ZSF_Brass_Ensemble_SE.sf2",
+   "original": "The Runners Soundfont (2).sf2"
+  }
+ ]
+}

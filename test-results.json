@@ -1,0 +1,123 @@
+{
+ "fecha": "2026-12-19T23:23:55.228Z",
+ "composiciones": 120,
+ "resultados": [
+  {
+   "n": "1. Generación en las 12 tonalidades",
+   "ok": true,
+   "det": "12 tonalidades",
+   "estado": "PASS"
+  },
+  {
+   "n": "2. Notas simultáneas reales (polifonía)",
+   "ok": true,
+   "det": "72/72 composiciones con polifonía≥40% tienen notas superpuestas",
+   "estado": "PASS"
+  },
+  {
+   "n": "3. Acordes e inversiones correctas",
+   "ok": true,
+   "det": "acordes 1114/1114, voicings 559/559, inversiones vistas: 3,0,1,2",
+   "estado": "PASS"
+  },
+  {
+   "n": "4. Acompañamientos coinciden con el acorde activo",
+   "ok": true,
+   "det": "115267/115267 notas",
+   "estado": "PASS"
+  },
+  {
+   "n": "5. Bajo adaptado a cambios armónicos",
+   "ok": true,
+   "det": "raíz presente en 6684/6684 cambios; notas sostenidas en conflicto: 0",
+   "estado": "PASS"
+  },
+  {
+   "n": "6. Acordes prestados respetados por acompañamientos",
+   "ok": true,
+   "det": "194/194 segmentos prestados",
+   "estado": "PASS"
+  },
+  {
+   "n": "7. Compatibilidad entre tonalidades relativas (escalas y Camelot)",
+   "ok": true,
+   "estado": "PASS"
+  },
+  {
+   "n": "8. Modulaciones coherentes (dominante preparatoria + nueva tónica)",
+   "ok": true,
+   "det": "15/15",
+   "estado": "PASS"
+  },
+  {
+   "n": "9. Sincronización entre pistas (transporte único)",
+   "ok": true,
+   "det": "todas las pistas usan la misma función de tiempo",
+   "estado": "PASS"
+  },
+  {
+   "n": "10. Exportación MIDI polifónica (ida y vuelta exacta)",
+   "ok": true,
+   "det": "posición, duración, nota y velocidad idénticas en 40 proyectos",
+   "estado": "PASS"
+  },
+  {
+   "n": "11. Reproducibilidad por semilla",
+   "ok": true,
+   "estado": "PASS"
+  },
+  {
+   "n": "12. Diversidad entre composiciones",
+   "ok": true,
+   "det": "120/120 melodías distintas, 5 estructuras, 120 progresiones distintas, similitud máxima de 4-gramas 0.10",
+   "estado": "PASS"
+  },
+  {
+   "n": "13. Conservación de notas bloqueadas al regenerar",
+   "ok": true,
+   "estado": "PASS"
+  },
+  {
+   "n": "14. Recorridos de regresión de MUSA 10 en Chrome",
+   "ok": null,
+   "det": "Ejecuta primero musa10-test.js",
+   "estado": "NO VERIFICADO"
+  },
+  {
+   "n": "15. Reproducción = Piano Roll = MIDI (misma función render)",
+   "ok": true,
+   "det": "contraste de datos del núcleo, ver también la prueba de navegador",
+   "estado": "PASS"
+  },
+  {
+   "n": "Extra. Evaluador interno: composiciones aprobadas",
+   "ok": true,
+   "det": "100% aprobadas, notas fuertes con función armónica 100%, resolución de saltos 90% (métricas heurísticas)",
+   "estado": "PASS"
+  },
+  {
+   "n": "Extra. Detección de tonalidad (top-3 contiene la real)",
+   "ok": true,
+   "det": "36/42",
+   "estado": "PASS"
+  },
+  {
+   "n": "Extra. Polifonía 0% produce melodía monofónica",
+   "ok": true,
+   "det": "2 casos",
+   "estado": "PASS"
+  },
+  {
+   "n": "Extra. Variantes A/B/C realmente distintas",
+   "ok": true,
+   "det": "260/260",
+   "estado": "PASS"
+  },
+  {
+   "n": "Extra. Reharmonización no modifica la melodía y ofrece alternativas",
+   "ok": true,
+   "det": "Am | A# | F#7 | B7 | Em | B7 | E7 | Am → jazz: Am9 | A#maj7 | C7 | Am9 | Am9 | Em9 | Am9 | Am9 → oscura: Am7 | A#maj7 | A#maj7 | E7 | E7 | Bm7 | Am9 | Am7",
+   "estado": "PASS"
+  }
+ ]
+}

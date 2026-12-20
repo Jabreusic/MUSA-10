@@ -1,0 +1,187 @@
+{
+  "banks": 44,
+  "programs": 901,
+  "audible": 901,
+  "quiet": [],
+  "perBank": {
+    "E-mu - Pyrex.sf2": [
+      252,
+      252
+    ],
+    "General MIDI - Waka 01.sf2": [
+      329,
+      329
+    ],
+    "Bateria - Boss DR-550 MKII.sf2": [
+      50,
+      50
+    ],
+    "Platillos - Cymbal 01.sf2": [
+      2,
+      2
+    ],
+    "Impactos - Hit Set 03.sf2": [
+      10,
+      10
+    ],
+    "Impactos - Hit Set 04.sf2": [
+      10,
+      10
+    ],
+    "Impactos - Orchestra Hits.sf2": [
+      1,
+      1
+    ],
+    "Campanas de iglesia - Roland.sf2": [
+      5,
+      5
+    ],
+    "Campanas y percusion afinada - Proteus 2.sf2": [
+      27,
+      27
+    ],
+    "Stratocaster - Buena Strat Marshall.sf2": [
+      1,
+      1
+    ],
+    "Coro Ahh - Florestan.sf2": [
+      1,
+      1
+    ],
+    "Coro Ahh - Korg.sf2": [
+      1,
+      1
+    ],
+    "Ensamble de metales - ZSF y The Runners.sf2": [
+      1,
+      1
+    ],
+    "Metales orquestales - Roland.sf2": [
+      6,
+      6
+    ],
+    "Trombones y metales - Pyrex.sf2": [
+      20,
+      20
+    ],
+    "Trompeta - Langtons.sf2": [
+      1,
+      1
+    ],
+    "Cuerdas y flautas.sf2": [
+      1,
+      1
+    ],
+    "Cuerdas y metales - Pyrex.sf2": [
+      46,
+      46
+    ],
+    "Orchestra Combo.sf2": [
+      21,
+      21
+    ],
+    "Orchestral Essentials.sf2": [
+      12,
+      12
+    ],
+    "Overture - Zemljak.sf2": [
+      3,
+      3
+    ],
+    "Philharmonic 2.sf2": [
+      14,
+      14
+    ],
+    "Arco - Variaciones.sf2": [
+      16,
+      16
+    ],
+    "Cuerdas - Kurzweil PC88.sf2": [
+      2,
+      2
+    ],
+    "Cuerdas orquestales - Genycis.sf2": [
+      1,
+      1
+    ],
+    "Cuerdas sinfonicas.sf2": [
+      1,
+      1
+    ],
+    "Ensamble de cuerdas - Concerto Cello.sf2": [
+      1,
+      1
+    ],
+    "Legato - 198.sf2": [
+      1,
+      1
+    ],
+    "Legato - Korg Triton.sf2": [
+      1,
+      1
+    ],
+    "Marcato - Roland.sf2": [
+      9,
+      9
+    ],
+    "Pizzicato - Ensamble 01.sf2": [
+      1,
+      1
+    ],
+    "Pizzicato - Viola.sf2": [
+      1,
+      1
+    ],
+    "Pizzicato - Violin SJO.sf2": [
+      1,
+      1
+    ],
+    "Pizzicato ligero - Waka 02.sf2": [
+      1,
+      1
+    ],
+    "Tremolo - Papelmedia.sf2": [
+      1,
+      1
+    ],
+    "Tremolo - Tremolande.sf2": [
+      1,
+      1
+    ],
+    "Lead - Squarish.sf2": [
+      1,
+      1
+    ],
+    "Moog - Crunk Sustain 2007.sf2": [
+      1,
+      1
+    ],
+    "OB-Xa - Brass y barridos.sf2": [
+      35,
+      35
+    ],
+    "Organo de iglesia - Cathedral.sf2": [
+      5,
+      5
+    ],
+    "Piano - Korg Triton.sf2": [
+      1,
+      1
+    ],
+    "Piano - Roland Nice.sf2": [
+      1,
+      1
+    ],
+    "Piano acustico - AI APiano 02.sf2": [
+      1,
+      1
+    ],
+    "Piano de cola - Motif.sf2": [
+      4,
+      4
+    ]
+  },
+  "withSF": 10186660,
+  "internal": 29702047,
+  "errors": []
+}

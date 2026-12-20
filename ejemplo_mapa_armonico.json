@@ -1,0 +1,217 @@
+{
+ "key": "A",
+ "scale": "minor",
+ "camelot": "8A",
+ "bpm": 140,
+ "ppq": 480,
+ "ts": [
+  4,
+  4
+ ],
+ "segments": [
+  {
+   "t": 0,
+   "d": 1920,
+   "bar": 0,
+   "localKey": "A",
+   "localScale": "minor",
+   "chord": "Am7",
+   "roman": "i7",
+   "root": "A",
+   "inversion": 2,
+   "structural": [
+    "A",
+    "C",
+    "E",
+    "G"
+   ],
+   "tensions": [
+    "D",
+    "B"
+   ],
+   "avoid": [
+    "F"
+   ],
+   "passing": [
+    "F"
+   ],
+   "borrowed": false,
+   "secondaryDominant": false
+  },
+  {
+   "t": 1920,
+   "d": 1920,
+   "bar": 1,
+   "localKey": "G",
+   "localScale": "mixolydian",
+   "chord": "D7",
+   "roman": "V7/bVII7",
+   "root": "D",
+   "inversion": 0,
+   "structural": [
+    "D",
+    "F#",
+    "A",
+    "C"
+   ],
+   "tensions": [
+    "E",
+    "F",
+    "B"
+   ],
+   "avoid": [
+    "G"
+   ],
+   "passing": [
+    "G"
+   ],
+   "borrowed": false,
+   "secondaryDominant": true
+  },
+  {
+   "t": 3840,
+   "d": 3840,
+   "bar": 2,
+   "localKey": "A",
+   "localScale": "minor",
+   "chord": "G7",
+   "roman": "bVII7",
+   "root": "G",
+   "inversion": 2,
+   "structural": [
+    "G",
+    "B",
+    "D",
+    "F"
+   ],
+   "tensions": [
+    "E",
+    "A"
+   ],
+   "avoid": [
+    "C"
+   ],
+   "passing": [
+    "C"
+   ],
+   "borrowed": false,
+   "secondaryDominant": false
+  },
+  {
+   "t": 7680,
+   "d": 1920,
+   "bar": 4,
+   "localKey": "D",
+   "localScale": "phrygDom",
+   "chord": "A7b9",
+   "roman": "V7/iv9",
+   "root": "A",
+   "inversion": 0,
+   "structural": [
+    "A",
+    "C#",
+    "E",
+    "G"
+   ],
+   "tensions": [
+    "A#",
+    "C",
+    "D#",
+    "F#"
+   ],
+   "avoid": [
+    "D"
+   ],
+   "passing": [
+    "D"
+   ],
+   "borrowed": true,
+   "secondaryDominant": true
+  },
+  {
+   "t": 9600,
+   "d": 1920,
+   "bar": 5,
+   "localKey": "A",
+   "localScale": "minor",
+   "chord": "Dm9",
+   "roman": "iv9",
+   "root": "D",
+   "inversion": 0,
+   "structural": [
+    "D",
+    "F",
+    "A",
+    "C"
+   ],
+   "tensions": [
+    "E",
+    "G",
+    "B"
+   ],
+   "avoid": [],
+   "passing": [],
+   "borrowed": false,
+   "secondaryDominant": false
+  },
+  {
+   "t": 11520,
+   "d": 1920,
+   "bar": 6,
+   "localKey": "A",
+   "localScale": "harmonic",
+   "chord": "E7b9",
+   "roman": "V7b9",
+   "root": "E",
+   "inversion": 0,
+   "structural": [
+    "E",
+    "G#",
+    "B",
+    "D"
+   ],
+   "tensions": [
+    "F"
+   ],
+   "avoid": [
+    "C",
+    "A"
+   ],
+   "passing": [
+    "C",
+    "A"
+   ],
+   "borrowed": false,
+   "secondaryDominant": false
+  },
+  {
+   "t": 13440,
+   "d": 1920,
+   "bar": 7,
+   "localKey": "A",
+   "localScale": "minor",
+   "chord": "Am7",
+   "roman": "i7",
+   "root": "A",
+   "inversion": 2,
+   "structural": [
+    "A",
+    "C",
+    "E",
+    "G"
+   ],
+   "tensions": [
+    "D",
+    "B"
+   ],
+   "avoid": [
+    "F"
+   ],
+   "passing": [
+    "F"
+   ],
+   "borrowed": false,
+   "secondaryDominant": false
+  }
+ ]
+}

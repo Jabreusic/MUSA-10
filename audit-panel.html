@@ -1,0 +1,75 @@
+<style>
+  #musicAudit {
+    margin: 8px 0;
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid #414852;
+    background: #191c23;
+  }
+  #musicAudit summary {
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 650;
+  }
+  #musicAudit .auditRow {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    flex-wrap: wrap;
+    margin-top: 7px;
+  }
+  #musicAudit button {
+    padding: 6px 9px;
+    font-size: 12px;
+  }
+  #issues {
+    max-height: 170px;
+    overflow: auto;
+    font-size: 12px;
+    line-height: 1.55;
+  }
+  #issues button {
+    display: block;
+    white-space: normal;
+    text-align: left;
+    margin: 3px 0;
+    width: 100%;
+  }
+  #auditStatus,
+  #noteWhy {
+    font-size: 12px;
+    margin-top: 5px;
+    color: #c9d2df;
+  }
+</style>
+<div id="musicAudit">
+  <details id="auditTools">
+    <summary>Auditoría musical · A4 = 440 Hz</summary>
+    <div class="auditRow">
+      <button id="detectHarmony">Detectar problemas armónicos</button>
+      <button id="tuneAudio">Corregir afinación</button>
+      <button id="fixHarmony">Reparar armonía</button>
+      <button id="fixBass">Corregir bajo</button>
+      <button id="resolveNotes">Resolver tensiones</button>
+      <button id="leadVoices">Mejorar conducción de voces</button>
+    </div>
+    <div class="auditRow">
+      <button id="hearA" disabled>▶ A · Original</button
+      ><button id="hearB" disabled>▶ B · Propuesta</button>
+      <button class="primary" id="commitB" disabled>Aplicar B</button
+      ><button id="restoreA" disabled>Restaurar A</button>
+    </div>
+    <div id="auditStatus" role="status">
+      Las correcciones crean una propuesta. Escucha ambas versiones antes de
+      aplicar.
+    </div>
+    <div id="issues"></div>
+  </details>
+  <div class="auditRow" style="font-size: 11px">
+    <span style="color: #70da97">● Acorde</span
+    ><span style="color: #73baff">● Tensión compatible</span
+    ><span style="color: #ffda62">● Paso o revisión</span
+    ><span style="color: #ff706e">● Posible conflicto</span>
+  </div>
+  <div id="noteWhy"></div>
+</div>
